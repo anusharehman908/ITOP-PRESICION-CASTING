@@ -6,8 +6,11 @@ import { Button } from '../components/ui/button';
 import { Input } from '../components/ui/input';
 import { Textarea } from '../components/ui/textarea';
 import { Card, CardContent, CardHeader } from '../components/ui/card';
+import { useNavigate } from "react-router-dom";
+
 
 export default function HeroSlider() {
+    const navigate = useNavigate();
   const [formData, setFormData] = useState({
     name: '',
     contact: '',
@@ -57,16 +60,19 @@ export default function HeroSlider() {
               transition={{ duration: 1, delay: 0.6 }}
               className="flex gap-4"
             >
-              <Button className="bg-white text-orange-600 font-semibold hover:scale-105 transition-transform hover:text-white ">
-                Explore Services
-              </Button>
+             <Button
+               className="bg-white text-orange-600 font-semibold hover:scale-105 transition-transform hover:text-white"
+               onClick={() => navigate("/about")} // replace "/services" with your desired route
+             >
+               Explore Services
+             </Button>
 
-              <Button
-                variant="outline"
-                className="border-white text-white bg-transparent hover:bg-white hover:text-orange-600 hover:scale-105 transition-transform"
-              >
-                See our pricing
-              </Button>
+            <Button
+               className="bg-white text-orange-600 font-semibold hover:scale-105 transition-transform hover:text-white"
+               onClick={() => navigate("/faqs")} // replace "/services" with your desired route
+             >
+               See our FAQ
+             </Button>
             </motion.div>
           </div>
 

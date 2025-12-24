@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import logo from '@/assets/logo.png'; // apna logo yahan import karo
+import logo from '@/assets/headerlogo.png'; // import your logo here
 
 import {
   Menu,
@@ -15,7 +15,7 @@ import {
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Link, useLocation } from 'react-router-dom';
-import { motion } from 'framer-motion';
+import { motion, AnimatePresence } from 'framer-motion';
 
 /* ===== NAV ITEMS ===== */
 const navItems = [
@@ -24,7 +24,6 @@ const navItems = [
   { label: 'Sustainability', href: '/sustainability' },
   { label: 'Public Relations', href: '/public-relations' },
   { label: 'FAQs', href: '/faqs' },
-  // { label: 'Careers', href: '/careers' },
   { label: 'Contact', href: '/contact' },
 ];
 
@@ -33,39 +32,25 @@ const operationsItems = [
   { label: 'Forged Products', href: '/operations/forged' },
   { label: 'Metals Products', href: '/operations/metals' },
   { label: 'Airframe Products', href: '/operations/airframe' },
+  { label: 'Steel Solutions', href: '/operations/steel' },
+  { label: 'Heavy Forging', href: '/operations/heavyforging' },
 ];
-
-/* ===== HEADER ANIMATION ===== */
-const headerVariants = {
-  hidden: {
-    y: -80,
-    opacity: 0,
-  },
-  visible: {
-    y: 0,
-    opacity: 1,
-    transition: {
-      duration: 0.8,
-      ease: 'easeOut',
-    },
-  },
-};
 
 export const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [isOperationsOpen, setIsOperationsOpen] = useState(false); // Mobile operations dropdown state
   const location = useLocation();
 
   return (
-   <motion.header
-  initial={{ y: -80, opacity: 0 }}
-  animate={{ y: 0, opacity: 1 }}
-  transition={{ duration: 0.8, ease: 'easeOut' }}
-  className="sticky top-0 z-50 bg-white"
->
-
+    <motion.header
+      initial={{ y: -80, opacity: 0 }}
+      animate={{ y: 0, opacity: 1 }}
+      transition={{ duration: 0.8, ease: 'easeOut' }}
+      className="sticky top-0 z-50 bg-white"
+    >
       {/* ================= TOP BAR ================= */}
-      <div className="border-b border-orange-500">
-        <div className="container mx-auto px-4 py-2 flex flex-col md:flex-row justify-between items-center gap-2 text-sm text-black">
+      <div className="border-b border-orange-500 hidden md:block">
+        <div className="container mx-auto px-4 py-2 flex justify-between items-center text-sm text-black">
           {/* LEFT */}
           <div className="flex items-center gap-4">
             <span className="flex items-center gap-1 hover:text-orange-500 transition">
@@ -103,12 +88,8 @@ export const Header = () => {
         <div className="container mx-auto px-4">
           <div className="flex items-center justify-between h-16 md:h-20">
             {/* LOGO */}
-          <Link to="/" className="flex items-center gap-3">
-            <img
-              src={logo}
-              alt="PCC Logo"
-              className="h-60 w-auto"
-            />
+            <Link to="/" className="flex items-center gap-3">
+              <img src={logo} alt="PCC Logo" className="h-20 w-auto" />
             </Link>
 
             {/* DESKTOP NAV */}
@@ -125,11 +106,9 @@ export const Header = () => {
                         <ChevronDown className="h-4 w-4" />
                       </span>
 
-                      {/* ORANGE UNDERLINE */}
                       <span className="absolute left-0 -bottom-1 h-[2px] w-0 bg-orange-500 transition-all duration-300 group-hover:w-full" />
                     </button>
 
-                    {/* DROPDOWN */}
                     <motion.div
                       initial={{ opacity: 0, y: 10 }}
                       animate={{ opacity: 1, y: 0 }}
@@ -172,46 +151,70 @@ export const Header = () => {
           </div>
 
           {/* MOBILE NAV */}
-          {isMenuOpen && (
-            <motion.nav
-              initial={{ height: 0, opacity: 0 }}
-              animate={{ height: 'auto', opacity: 1 }}
-              transition={{ duration: 0.4 }}
-              className="lg:hidden border-t border-orange-500 bg-white"
-            >
-              {navItems.map((item) =>
-                item.hasDropdown ? (
-                  <div key={item.label} className="px-4 py-2">
-                    <div className="flex justify-between items-center font-medium text-black">
+          <AnimatePresence>
+            {isMenuOpen && (
+              <motion.nav
+                initial={{ height: 0, opacity: 0 }}
+                animate={{ height: 'auto', opacity: 1 }}
+                exit={{ height: 0, opacity: 0 }}
+                transition={{ duration: 0.4 }}
+                className="lg:hidden border-t border-orange-500 bg-white overflow-hidden"
+              >
+                {navItems.map((item) =>
+                  item.hasDropdown ? (
+                    <div key={item.label} className="px-4 py-2">
+                      <button
+                        className="flex justify-between items-center w-full font-medium text-black"
+                        onClick={() =>
+                          setIsOperationsOpen(!isOperationsOpen)
+                        }
+                      >
+                        {item.label}
+                        <ChevronDown
+                          className={`transition-transform duration-300 ${
+                            isOperationsOpen ? 'rotate-180' : ''
+                          }`}
+                        />
+                      </button>
+
+                      {/* MOBILE DROPDOWN */}
+                      <AnimatePresence>
+                        {isOperationsOpen && (
+                          <motion.div
+                            initial={{ height: 0, opacity: 0 }}
+                            animate={{ height: 'auto', opacity: 1 }}
+                            exit={{ height: 0, opacity: 0 }}
+                            transition={{ duration: 0.4 }}
+                            className="ml-4 border-l border-orange-500 overflow-hidden"
+                          >
+                            {operationsItems.map((op) => (
+                              <Link
+                                key={op.label}
+                                to={op.href}
+                                className="block px-4 py-2 text-sm hover:text-orange-500"
+                                onClick={() => setIsMenuOpen(false)}
+                              >
+                                {op.label}
+                              </Link>
+                            ))}
+                          </motion.div>
+                        )}
+                      </AnimatePresence>
+                    </div>
+                  ) : (
+                    <Link
+                      key={item.label}
+                      to={item.href}
+                      className="block px-4 py-3 font-medium text-black hover:text-orange-500"
+                      onClick={() => setIsMenuOpen(false)}
+                    >
                       {item.label}
-                      <ChevronDown />
-                    </div>
-                    <div className="ml-4 border-l border-orange-500">
-                      {operationsItems.map((op) => (
-                        <Link
-                          key={op.label}
-                          to={op.href}
-                          className="block px-4 py-2 text-sm hover:text-orange-500"
-                          onClick={() => setIsMenuOpen(false)}
-                        >
-                          {op.label}
-                        </Link>
-                      ))}
-                    </div>
-                  </div>
-                ) : (
-                  <Link
-                    key={item.label}
-                    to={item.href}
-                    className="block px-4 py-3 font-medium text-black hover:text-orange-500"
-                    onClick={() => setIsMenuOpen(false)}
-                  >
-                    {item.label}
-                  </Link>
-                )
-              )}
-            </motion.nav>
-          )}
+                    </Link>
+                  )
+                )}
+              </motion.nav>
+            )}
+          </AnimatePresence>
         </div>
       </div>
     </motion.header>

@@ -15,7 +15,7 @@ const cards = [
   {
     title: "Work Environment",
     desc: "The Company is committed to recruiting, training, and promoting employees who rise to these challenges.",
-    link: "/operations",
+    link: "/operations/heavyforging",
     icon: (
       <>
         <circle cx="6" cy="6" r="3" />
@@ -38,19 +38,19 @@ const cards = [
   {
     title: "Ethical Standards",
     desc: "All PCC employees share responsibility to maintain the highest legal and ethical standards",
-    link: "/faqs",
+    link: "/public-relations",
     icon: <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1zM4 22v-7" />,
   },
   {
     title: "Safeguarding",
     desc: " the environment by reducing the impact of current and future operations through  .",
-    link: "/careers",
+    link: "/operations/forged",
     icon: <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />,
   },
   {
     title: "PCC reduces",
     desc: "Maximizing the recycling of materials Maximizing the use of nontoxic substances.",
-    link: "/operations/forged",
+    link: "/operations/metals",
     icon: <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />,
   },
 ];

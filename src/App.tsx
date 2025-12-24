@@ -6,13 +6,17 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Index from "./pages/Index";
 import About from "./pages/About";
 import Operations from "./pages/Operations";
-import ProductDetail from "./pages/ProductDetail";
 import Sustainability from "./pages/Sustainability";
 import PublicRelations from "./pages/PublicRelations";
 import FAQs from "./pages/FAQs";
-// import Careers from "./pages/Careers";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
+import InvestmentCast from "./pages/InvestmentCast";
+import AirFram from "./pages/AirFram";
+import Forged from "./pages/Forged";
+import Metals from "./pages/Metals";
+import Steel from "./pages/Steel";
+import HeavyForging from "./pages/HeavyForging";
 
 const queryClient = new QueryClient();
 
@@ -26,11 +30,17 @@ const App = () => (
           <Route path="/" element={<Index />} />
           <Route path="/about" element={<About />} />
           <Route path="/operations" element={<Operations />} />
-          <Route path="/operations/:id" element={<ProductDetail />} />
+          <Route path="/operations/investment-cast" element={<InvestmentCast />} /> 
+          <Route path="/operations/airframe" element={<AirFram />} />
+          <Route path="/operations/forged" element={<Forged />} />
+          <Route path="/operations/metals" element={<Metals />} /> 
+          <Route path="/operations/steel" element={<Steel />} /> 
+          <Route path="/operations/heavyforging" element={<HeavyForging />} /> 
+
+
           <Route path="/sustainability" element={<Sustainability />} />
           <Route path="/public-relations" element={<PublicRelations />} />
           <Route path="/faqs" element={<FAQs />} />
-          {/* <Route path="/careers" element={<Careers />} /> */}
           <Route path="/contact" element={<Contact />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
@@ -40,3 +50,41 @@ const App = () => (
 );
 
 export default App;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

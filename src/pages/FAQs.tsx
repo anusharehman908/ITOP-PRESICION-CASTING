@@ -2,7 +2,6 @@ import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { ChevronRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { faqs } from '@/data/siteData';
 import {
   Accordion,
   AccordionContent,
@@ -76,11 +75,7 @@ const FAQs = () => {
               transition={{ duration: 1 }}
               className="max-w-3xl mx-auto"
             >
-              <Accordion type="single" collapsible className="space-y-4">
-                {faqs.map((faq, index) => (
-                  <FAQMotionItem key={index} faq={faq} index={index} />
-                ))}
-              </Accordion>
+             
             </motion.div>
           </div>
         </section>

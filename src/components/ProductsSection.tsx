@@ -1,58 +1,138 @@
-import { ArrowRight } from 'lucide-react';
-import { Link } from 'react-router-dom';
-import { products } from '@/data/siteData';
+import { Link } from "react-router-dom";
+import { motion } from "framer-motion";
+import img1 from "@/assets/prodetails1.png";
+import img2 from "@/assets/prodetails2.jpg";
+import img3 from "@/assets/prodetails3.png";
+import img4 from "@/assets/prodetails4.jpg";
+import img5 from "@/assets/prodetails5.png";
+import img6 from "@/assets/prodetails6.png";
 
-export const ProductsSection = () => {
+
+
+const products = [
+  {
+    id: 1,
+    title: "Investment Cast Products",
+    category: "Investment Cast",
+    desc: "High-Precision Investment Casting Solutions",
+    img: img1,
+    link: "/operations/investment-cast",
+  },
+  {
+    id: 2,
+    title: "Precision Forged Products",
+    category: "Forged Products",
+    desc: "Forged products are manufactured",
+    img: img2,
+    link: "/operations/forged",
+  },
+  {
+    id: 3,
+    title: "Precision Metals Products",
+    category: "Metals Products",
+    desc: "Top-notch metals products for industrial use.",
+    img: img3,
+    link: "/operations/metals",
+  },
+  {
+    id: 4,
+    title: "Airframe Parts",
+    category: "Airframe",
+    desc: "ITOP Precision Casting Airframe Products",
+    img: img4,
+    link: "/operations/airframe",
+  },
+  {
+    id: 5,
+    title: "Steel Solutions",
+    category: "Steel",
+    desc: "Our Steel Solutions offer high-performance,.",
+    img: img5,
+    link: "/operations/steel",
+  },
+  {
+    id: 6,
+    title: "Heavy Forging",
+    category: "Heavy Forging",
+    desc: "Heavy-duty forging for industrial use.",
+    img: img6,
+    link: "/operations/heavyforging",
+  },
+];
+
+export default function ProductsSection() {
   return (
-    <section className="py-16 md:py-24 bg-background" id="operations">
-      <div className="container mx-auto px-4">
-        {/* Intro text */}
-        <div className="max-w-3xl mb-12 md:mb-16">
-          <h1 className="text-3xl md:text-5xl font-bold text-black mb-4">Investment Cast <span className="text-orange-600">Products</span></h1>
-          <p className="text-lg text-foreground leading-relaxed mb-6">
-            We are the market leader in manufacturing large, complex structural investment castings, 
-            airfoil castings, forged components, aerostructures and highly engineered, critical 
-            fasteners for aerospace applications.
-          </p>
-          <p className="text-lg text-foreground leading-relaxed mb-6">
-            In addition, we are the leading producer of airfoil castings for the industrial gas 
-            turbine market. We also manufacture extruded seamless pipe, fittings, and forging 
-            products for power generation and oil & gas applications.
-          </p>
-          <p className="text-lg text-foreground leading-relaxed">
-            With such critical applications, we insist on quality and dependability – not just in 
-            the materials and products we make, but in the people we recruit.
-          </p>
+    <motion.section
+      initial={{ opacity: 0, y: 60 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.9, ease: "easeOut" }}
+      className="text-gray-600 body-font"
+    >
+      <div className="container px-5 py-24 mx-auto">
+
+        {/* ===== HEADING ===== */}
+        <div className="text-center mb-16">
+          <h1 className="text-4xl font-bold text-gray-900">
+            Operation <span className="text-orange-500">ITOP Precision Casting </span>
+          </h1>
+
+          {/* Orange underline */}
+          <div className="w-32 h-1 bg-orange-500 mx-auto mt-4 rounded"></div>
         </div>
 
-        {/* Products grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {products.slice(0, 4).map((product, index) => (
-            <Link
-              key={product.id}
-              to={`/operations/${product.id}`}
-              className="group block overflow-hidden rounded-lg shadow-card hover:shadow-card-hover transition-all duration-300"
-              style={{ animationDelay: `${index * 100}ms` }}
+        {/* ===== CARDS ===== */}
+        <div className="flex flex-wrap -m-4">
+          {products.map((item, index) => (
+            <motion.div
+              key={item.id}
+              className="p-4 md:w-1/3"
+              initial={{ opacity: 0, y: 40 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: index * 0.15 }}
+              whileHover={{ scale: 1.05 }}
             >
-              <div className="relative h-48 overflow-hidden">
+              <div className="h-full border-2 border-gray-200 rounded-lg overflow-hidden shadow-sm hover:shadow-xl transition">
                 <img
-                  src={product.image}
-                  alt={product.title}
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  className="lg:h-48 md:h-36 w-full object-cover object-center"
+                  src={item.img}
+                  alt={item.title}
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-foreground/60 to-transparent" />
+
+                <div className="p-6">
+                  <h2 className="tracking-widest text-xs font-medium text-gray-400 mb-1">
+                    {item.category}
+                  </h2>
+
+                  <h1 className="text-lg font-semibold text-gray-900 mb-3">
+                    {item.title}
+                  </h1>
+
+                  <p className="leading-relaxed mb-4">{item.desc}</p>
+
+                  <Link
+                    to={item.link}
+                    className="text-orange-500 inline-flex items-center font-medium"
+                  >
+                    Learn More
+                    <svg
+                      className="w-4 h-4 ml-2"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      fill="none"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    >
+                      <path d="M5 12h14"></path>
+                      <path d="M12 5l7 7-7 7"></path>
+                    </svg>
+                  </Link>
+                </div>
               </div>
-              <div className="p-4 bg-card">
-                <h3 className="text-lg font-bold text-primary group-hover:underline flex items-center gap-2">
-                  {product.title}
-                  <ArrowRight className="h-4 w-4 opacity-0 group-hover:opacity-100 transition-opacity" />
-                </h3>
-                <p className="text-muted-foreground mt-1">{product.shortDescription}</p>
-              </div>
-            </Link>
+            </motion.div>
           ))}
         </div>
       </div>
-    </section>
+    </motion.section>
   );
-};
+}

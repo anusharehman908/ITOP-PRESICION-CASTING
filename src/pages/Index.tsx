@@ -1,11 +1,12 @@
 import { Header } from '@/components/Header';
 // import { HeroSlider } from '@/components/HeroSlider';
-import { ProductsSection } from '@/components/ProductsSection';
+
 // import { StatsSection } from '@/components/StatsSection';
 import { CTASection } from '@/components/CTASection';
 import { Footer } from '@/components/Footer';
 import HeroSlider from '@/components/HeroSlider';
 import StatsSection from '@/components/StatsSection';
+import ProductsSection from '@/components/ProductsSection';
 
 const Index = () => {
   return (
