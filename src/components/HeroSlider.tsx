@@ -83,63 +83,64 @@ export default function HeroSlider() {
             transition={{ duration: 1 }}
             className="hidden lg:flex flex-1 relative max-w-lg"
           >
-            {/* FORM CARD (TRANSPARENT) */}
-            <Card className="relative z-10 bg-white/30 backdrop-blur-xl text-black shadow-2xl border border-white/40 p-8 rounded-3xl">
-              <CardHeader className="space-y-2">
-                <h2 className="text-2xl font-bold text-orange-600">
-                  Contact Us
-                </h2>
-                <h3 className="text-lg font-medium text-black">
-                  Let's Talk About Your Project
-                </h3>
-                <p className="text-sm text-black/70">
-                  Fill out the form and our team will contact you shortly.
-                </p>
-              </CardHeader>
+       {/* FORM CARD (WHITE) */}
+<Card className="relative z-10 bg-white text-black shadow-2xl p-8 rounded-3xl">
+  <CardHeader className="space-y-2">
+    <h2 className="text-2xl font-bold text-orange-600">
+      Contact Us
+    </h2>
+    <h3 className="text-lg font-medium text-black">
+      Let's Talk About Your Project
+    </h3>
+    <p className="text-sm text-black/70">
+      Fill out the form and our team will contact you shortly.
+    </p>
+  </CardHeader>
 
-              <CardContent>
-                <form onSubmit={handleSubmit} className="space-y-4">
-                  <Input
-                    placeholder="Your Name*"
-                    required
-                    className="bg-white/50 backdrop-blur-md border-white/50"
-                    onChange={(e) =>
-                      setFormData({ ...formData, name: e.target.value })
-                    }
-                  />
-                  <Input
-                    placeholder="Your Contact Number*"
-                    required
-                    className="bg-white/50 backdrop-blur-md border-white/50"
-                    onChange={(e) =>
-                      setFormData({ ...formData, contact: e.target.value })
-                    }
-                  />
-                  <Input
-                    type="email"
-                    placeholder="Your Email*"
-                    required
-                    className="bg-white/50 backdrop-blur-md border-white/50"
-                    onChange={(e) =>
-                      setFormData({ ...formData, email: e.target.value })
-                    }
-                  />
-                  <Textarea
-                    placeholder="Your Message"
-                    className="bg-white/50 backdrop-blur-md border-white/50"
-                    onChange={(e) =>
-                      setFormData({ ...formData, message: e.target.value })
-                    }
-                  />
-                  <Button
-                    type="submit"
-                    className="w-full py-5 bg-orange-600 text-white font-semibold hover:bg-black hover:scale-105 transition-transform"
-                  >
-                    Get a Free Quote
-                  </Button>
-                </form>
-              </CardContent>
-            </Card>
+  <CardContent>
+    <form onSubmit={handleSubmit} className="space-y-4">
+      <Input
+        placeholder="Your Name*"
+        required
+        className="bg-white border border-black"
+        onChange={(e) =>
+          setFormData({ ...formData, name: e.target.value })
+        }
+      />
+      <Input
+        placeholder="Your Contact Number*"
+        required
+        className="bg-white border border-black"
+        onChange={(e) =>
+          setFormData({ ...formData, contact: e.target.value })
+        }
+      />
+      <Input
+        type="email"
+        placeholder="Your Email*"
+        required
+        className="bg-white border border-black"
+        onChange={(e) =>
+          setFormData({ ...formData, email: e.target.value })
+        }
+      />
+      <Textarea
+        placeholder="Your Message"
+        className="bg-white border border-black"
+        onChange={(e) =>
+          setFormData({ ...formData, message: e.target.value })
+        }
+      />
+      <Button
+        type="submit"
+        className="w-full py-5 bg-orange-600 text-white font-semibold hover:bg-black hover:scale-105 transition-transform"
+      >
+        Get a Free Quote
+      </Button>
+    </form>
+  </CardContent>
+</Card>
+
           </motion.div>
         </motion.div>
       </div>
