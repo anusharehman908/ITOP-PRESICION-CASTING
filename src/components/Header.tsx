@@ -55,21 +55,21 @@ export const Header = () => {
           <div className="flex items-center gap-4">
             <span className="flex items-center gap-1 hover:text-orange-500 transition">
               <MapPin className="h-4 w-4" />
-              Karachi, Pakistan
+             Zouping City, Shandong Pro, China.
             </span>
             <a
-              href="tel:+923001234567"
+              href="tel:8618054512559"
               className="flex items-center gap-1 hover:text-orange-500 transition"
             >
               <Phone className="h-4 w-4" />
-              +92 300 1234567
+             +8618054512559
             </a>
             <a
-              href="mailto:info@pcc.com"
+              href="mailto:castingandforging@yeah.net"
               className="flex items-center gap-1 hover:text-orange-500 transition"
             >
               <Mail className="h-4 w-4" />
-              info@pcc.com
+              castingandforging@yeah.net
             </a>
           </div>
 
