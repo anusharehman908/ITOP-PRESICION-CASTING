@@ -1,4 +1,4 @@
-  import { Facebook, Linkedin, Youtube, MapPin, Phone, Mail } from 'lucide-react';
+   import { Facebook, Linkedin, Youtube, MapPin, Phone, Mail } from 'lucide-react';
   import { Link } from 'react-router-dom';
 
   const footerLinks = {
@@ -10,9 +10,9 @@
     ],
     resources: [
       { label: 'FAQs', href: '/faqs' },
-      { label: 'Careers', href: '/careers' },
+      { label: 'Heavyforging', href: '/operations/heavyforging' },
       { label: 'Contact', href: '/contact' },
-      { label: 'Site Map', href: '/' },
+      { label: 'steel', href: '/operations/steel' },
     ],
     legal: [
       { label: 'Privacy Policy', href: '#privacy' },
@@ -101,26 +101,25 @@
                 <li className="flex items-start gap-3">
                   <MapPin className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
                   <span className="text-primary-foreground/70 text-sm">
-                    4650 SW Macadam Avenue, Suite 400<br />
-                    Portland, Oregon 97239
+                   Zouping City, Shandong Pro, China.
                   </span>
                 </li>
                 <li className="flex items-center gap-3">
                   <Phone className="h-5 w-5 text-primary flex-shrink-0" />
                   <a
-                    href="tel:+15039466200"
+                    href="tel:8618054512559"
                     className="text-primary-foreground/70 hover:text-primary transition-colors text-sm"
                   >
-                    (503) 946-6200
+                    8618054512559
                   </a>
                 </li>
                 <li className="flex items-center gap-3">
                   <Mail className="h-5 w-5 text-primary flex-shrink-0" />
                   <a
-                    href="mailto:info@precast.com"
+                    href="mailto:castingandforging@yeah.net"
                     className="text-primary-foreground/70 hover:text-primary transition-colors text-sm"
                   >
-                    info@precast.com
+                   castingandforging@yeah.net
                   </a>
                 </li>
               </ul>
