@@ -17,12 +17,12 @@ import gallery6 from '@/assets/products8.jpg';
 
 /* ================= GALLERY DATA ================= */
 const galleryItems = [
-  { img: gallery1, subtitle: 'PCC Quick Facts', title: 'Operating Structure', desc: 'It takes an average of 300,000 PCC fasteners to assemble a modern aircraft.' },
-  { img: gallery2, subtitle: 'PCC Quick Facts', title: 'Advanced Manufacturing', desc: 'PCC manufactures the world’s largest diameter investment casting.' },
-  { img: gallery3, subtitle: 'PCC Quick Facts', title: 'Material Innovation', desc: 'More than 75% of nickel alloys developed in-house.' },
-  { img: gallery4, subtitle: 'PCC Quick Facts', title: 'Precision Machining', desc: 'Largest milling machine equals the length of a football field.' },
-  { img: gallery5, subtitle: 'PCC Quick Facts', title: 'Industrial Scale', desc: 'Ed Cooley begins running the investment casting operation..' },
-  { img: gallery6, subtitle: 'PCC Quick Facts', title: 'Strategic Growth', desc: 'Backed by long-term industrial investment leadership.' },
+  { img: gallery1, subtitle: 'ITOP Quick Facts', title: 'Operating Structure', desc: 'It takes an average of 300,000 ITOP fasteners to assemble a modern aircraft.' },
+  { img: gallery2, subtitle: 'ITOP Quick Facts', title: 'Advanced Manufacturing', desc: 'ITOP manufactures the world’s largest diameter investment casting.' },
+  { img: gallery3, subtitle: 'ITOP Quick Facts', title: 'Material Innovation', desc: 'More than 75% of nickel alloys developed in-house.' },
+  { img: gallery4, subtitle: 'ITOP Quick Facts', title: 'Precision Machining', desc: 'Largest milling machine equals the length of a football field.' },
+  { img: gallery5, subtitle: 'ITOP Quick Facts', title: 'Industrial Scale', desc: 'Ed Cooley begins running the investment casting operation..' },
+  { img: gallery6, subtitle: 'ITOP Quick Facts', title: 'Strategic Growth', desc: 'Backed by long-term industrial investment leadership.' },
 ];
 
 /* ================= PRESS RELEASES ================= */
@@ -118,16 +118,16 @@ const PublicRelations = () => {
             <motion.div className="flex flex-col text-center w-full mb-20" variants={fadeUp}>
               <h2 className="text-lg sm:text-xl text-orange-600 mb-2 font-bold">CORPORATE GROWTH TIMELINE</h2>
               <h1 className="sm:text-3xl text-2xl font-bold title-font mb-4 text-gray-900">Precision Castparts Corp. Strategic Acquisitions</h1>
-              <p className="lg:w-2/3 mx-auto leading-relaxed text-base">Over the years, PCC has expanded its global footprint through strategic acquisitions, strengthening its leadership in aerospace, defense, industrial metals, and advanced manufacturing.</p>
+              <p className="lg:w-2/3 mx-auto leading-relaxed text-base">Over the years, ITOP has expanded its global footprint through strategic acquisitions, strengthening its leadership in aerospace, defense, industrial metals, and advanced manufacturing.</p>
             </motion.div>
 
             <div className="flex flex-wrap">
               {[
-                { year: '1999', title: 'Wyman-Gordon', desc: 'PCC acquires Wyman-Gordon, a forging business with operations in Massachusetts, Texas, and Scotland, along with several casting companies.' },
-                { year: '2003', title: 'SPS Technologies', desc: 'Acquisition of SPS Technologies established PCC’s Fasteners platform, supplying critical aerospace fasteners worldwide.' },
+                { year: '1999', title: 'Wyman-Gordon', desc: 'ITOP acquires Wyman-Gordon, a forging business with operations in Massachusetts, Texas, and Scotland, along with several casting companies.' },
+                { year: '2003', title: 'SPS Technologies', desc: 'Acquisition of SPS Technologies established ITOP’s Fasteners platform, supplying critical aerospace fasteners worldwide.' },
                 { year: '2006', title: 'Special Metals', desc: 'World leader in high-nickel alloys with over 70 patented alloys for mission-critical aerospace and industrial applications.' },
-                { year: '2011', title: 'Primus International', desc: 'Created PCC’s Aerostructures platform and enabled multiple follow-on aerospace acquisitions.' },
-                { year: '2013', title: 'TIMET & Permaswage', desc: 'TIMET made PCC the largest titanium sponge producer in North America. Permaswage strengthened fluid conveyance system solutions.' },
+                { year: '2011', title: 'Primus International', desc: 'Created ITOP’s Aerostructures platform and enabled multiple follow-on aerospace acquisitions.' },
+                { year: '2013', title: 'TIMET & Permaswage', desc: 'TIMET made ITOP the largest titanium sponge producer in North America. Permaswage strengthened fluid conveyance system solutions.' },
                 { year: '2015', title: 'Noranco', desc: 'Premier supplier of complex machined and fabricated components for aero-engine, landing gear, and airframe applications.' },
               ].map((item, index) => (
                 <motion.div key={index} className="xl:w-1/4 lg:w-1/2 md:w-full px-8 py-6 border-l-2 border-orange-200" variants={slideLeft}>
@@ -159,7 +159,7 @@ const PublicRelations = () => {
           <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" className="block w-5 h-5 text-gray-400 mb-4" viewBox="0 0 975.036 975.036">
             <path d="M925.036 57.197h-304c-27.6 0-50 22.4-50 50v304c0 27.601 22.4 50 50 50h145.5c-1.9 79.601-20.4 143.3-55.4 191.2-27.6 37.8-69.399 69.1-125.3 93.8-25.7 11.3-36.8 41.7-24.8 67.101l36 76c11.6 24.399 40.3 35.1 65.1 24.399 66.2-28.6 122.101-64.8 167.7-108.8 55.601-53.7 93.7-114.3 114.3-181.9 20.601-67.6 30.9-159.8 30.9-276.8v-239c0-27.599-22.401-50-50-50zM106.036 913.497c65.4-28.5 121-64.699 166.9-108.6 56.1-53.7 94.4-114.1 115-181.2 20.6-67.1 30.899-159.6 30.899-277.5v-239c0-27.6-22.399-50-50-50h-304c-27.6 0-50 22.4-50 50v304c0 27.601 22.4 50 50 50h145.5c-1.9 79.601-20.4 143.3-55.4 191.2-27.6 37.8-69.4 69.1-125.3 93.8-25.7 11.3-36.8 41.7-24.8 67.101l35.9 75.8c11.601 24.399 40.501 35.2 65.301 24.399z"></path>
           </svg>
-          <p className="leading-relaxed mb-6">At PCC, we strive to perform with integrity—every day and in everything 
+          <p className="leading-relaxed mb-6">At ITOP, we strive to perform with integrity—every day and in everything 
             we do. Ethical behavior is the cornerstone of integrity and is everyone’s 
             responsibility, from members of senior management to the newest 
             employee. This Code of Conduct, which applies to all of us, provides 
@@ -168,7 +168,7 @@ const PublicRelations = () => {
           <a className="inline-flex items-center">
             <img alt="testimonial" src={testimonial1} className="w-12 h-12 rounded-full flex-shrink-0 object-cover object-center" />
             <span className="flex-grow flex flex-col pl-4">
-              <span className="title-font font-medium text-gray-900"> PCC, we strive</span>
+              <span className="title-font font-medium text-gray-900"> ITOP, we strive</span>
               <span className="text-gray-500 text-sm">WHY WE HAVE A CODE OF CONDUCT
 </span>
             </span>
@@ -182,10 +182,10 @@ const PublicRelations = () => {
             <path d="M925.036 57.197h-304c-27.6 0-50 22.4-50 50v304c0 27.601 22.4 50 50 50h145.5c-1.9 79.601-20.4 143.3-55.4 191.2-27.6 37.8-69.399 69.1-125.3 93.8-25.7 11.3-36.8 41.7-24.8 67.101l36 76c11.6 24.399 40.3 35.1 65.1 24.399 66.2-28.6 122.101-64.8 167.7-108.8 55.601-53.7 93.7-114.3 114.3-181.9 20.601-67.6 30.9-159.8 30.9-276.8v-239c0-27.599-22.401-50-50-50zM106.036 913.497c65.4-28.5 121-64.699 166.9-108.6 56.1-53.7 94.4-114.1 115-181.2 20.6-67.1 30.899-159.6 30.899-277.5v-239c0-27.6-22.399-50-50-50h-304c-27.6 0-50 22.4-50 50v304c0 27.601 22.4 50 50 50h145.5c-1.9 79.601-20.4 143.3-55.4 191.2-27.6 37.8-69.4 69.1-125.3 93.8-25.7 11.3-36.8 41.7-24.8 67.101l35.9 75.8c11.601 24.399 40.501 35.2 65.301 24.399z"></path>
           </svg>
           <p className="leading-relaxed mb-6">Your Responsibilities
-            As an employee in a PCC company, you need to review this Code thoroughly 
+            As an employee in a ITOP company, you need to review this Code thoroughly 
             and refer to it when work issues arise and you are unsure how to proceed. 
             Your business unit or division may issue its own policies and procedures, as 
-            may PCC itself. You must follow those policies and procedures in addition to 
+            may ITOP itself. You must follow those policies and procedures in addition to 
             those found in this Code</p>
           <a className="inline-flex items-center">
             <img alt="testimonial" src={testimonial2} className="w-12 h-12 rounded-full flex-shrink-0 object-cover object-center" />

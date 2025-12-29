@@ -144,14 +144,14 @@ const InvestmentCast = () => {
                 Power Applications
               </h2>
               <p className="leading-relaxed text-gray-700">
-                PCC manufactures extruded seamless pipe, fittings, and forgings for power generation and oil & gas applications. High-Pressure Blades and Vanes
+                ITOP manufactures extruded seamless pipe, fittings, and forgings for power generation and oil & gas applications. High-Pressure Blades and Vanes
               </p>
 
               <h2 className="title-font text-2xl sm:text-3xl mt-6 mb-2 text-gray-900">
                 Industrial Applications
               </h2>
               <p className="leading-relaxed text-gray-700">
-                PCC is a leading producer of medical castings, Formula One components, and parts for the US Space Program. Impellers, Medical Prosthetics, Spinners
+                ITOP is a leading producer of medical castings, Formula One components, and parts for the US Space Program. Impellers, Medical Prosthetics, Spinners
               </p>
             </div>
 

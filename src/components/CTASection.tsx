@@ -19,7 +19,7 @@ export const CTASection = () => {
 
   const services: Service[] = [
     {
-      title: "PCC Careers",
+      title: "ITOP Careers",
       description: "Career development and advancement.",
       icon: (
         <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24">
@@ -37,8 +37,8 @@ export const CTASection = () => {
       ),
     },
     {
-      title: "About PCC",
-      description: "PCC is a world-class, global manufacturing organization.",
+      title: "About ITOP",
+      description: "ITOP is a world-class, global manufacturing organization.",
       icon: (
         <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24">
           <path strokeLinecap="round" strokeLinejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />

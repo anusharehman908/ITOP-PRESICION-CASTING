@@ -159,24 +159,24 @@ const Contact = () => {
                       <div className="flex items-start gap-4">
                         <MapPin className="h-5 w-5 text-primary mt-1" />
                         <div>
-                          <p className="text-foreground">4650 SW Macadam Avenue, Suite 400</p>
-                          <p className="text-muted-foreground">Portland, Oregon 97239</p>
+                          <p className="text-foreground">  Zouping City, Shandong Pro,</p>
+                          <p className="text-muted-foreground"> China.</p>
                         </div>
                       </div>
                       <div className="flex items-center gap-4">
                         <Phone className="h-5 w-5 text-primary" />
-                        <a href="tel:+15039466200" className="text-foreground hover:text-primary">(503) 946-6200</a>
+                        <a href="tel:+8618054512559" className="text-foreground hover:text-primary">+8618054512559</a>
                       </div>
                       <div className="flex items-center gap-4">
                         <Mail className="h-5 w-5 text-primary" />
-                        <a href="mailto:info@precast.com" className="text-foreground hover:text-primary">info@precast.com</a>
+                        <a href="mailto:castingandforging@yeah.net" className="text-foreground hover:text-primary">castingandforging@yeah.net</a>
                       </div>
                     </div>
                   </div>
 
                   <div className="bg-secondary p-6 rounded-lg">
                     <h3 className="font-bold text-foreground mb-2">Business Hours</h3>
-                    <p className="text-muted-foreground">Monday - Friday: 8:00 AM - 5:00 PM PST</p>
+                    <p className="text-muted-foreground">Monday - Friday: 8:00 AM - 5:00 PM China</p>
                     <p className="text-muted-foreground">Saturday - Sunday: Closed</p>
                   </div>
                 </div>

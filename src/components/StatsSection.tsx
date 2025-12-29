@@ -7,8 +7,8 @@ import backgroundImg from "@/assets/forged-products.jpg"; // <-- Import your bac
 /* ===== CARD DATA ===== */
 const cards = [
   {
-    title: "PCC Culture",
-    desc: "Precision Castparts Corp. (PCC) is a world-class, global manufacturing organization relentless ",
+    title: "ITOP Culture",
+    desc: "ITOP Precision . (ITOP) is a world-class, global manufacturing organization relentless ",
     link: "/about",
     icon: <path d="M22 12h-4l-3 9L9 3l-3 9H2" />,
   },
@@ -37,7 +37,7 @@ const cards = [
   },
   {
     title: "Ethical Standards",
-    desc: "All PCC employees share responsibility to maintain the highest legal and ethical standards",
+    desc: "All ITOP Presicion  employees share responsibility to maintain the highest legal and ethical standards",
     link: "/public-relations",
     icon: <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1zM4 22v-7" />,
   },
@@ -48,7 +48,7 @@ const cards = [
     icon: <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />,
   },
   {
-    title: "PCC reduces",
+    title: "ITOP reduces",
     desc: "Maximizing the recycling of materials Maximizing the use of nontoxic substances.",
     link: "/operations/metals",
     icon: <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />,

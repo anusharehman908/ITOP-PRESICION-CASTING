@@ -1,5 +1,6 @@
    import { Facebook, Linkedin, Youtube, MapPin, Phone, Mail } from 'lucide-react';
   import { Link } from 'react-router-dom';
+  import Logo from "../assets/Footerlogo.png";
 
   const footerLinks = {
     company: [
@@ -23,17 +24,24 @@
 
   export const Footer = () => {
     return (
-      <footer className="bg-foreground text-primary-foreground mt-40">
-        <div className="container mx-auto px-4 py-12 md:py-16">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
-            {/* Company info */}
-            <div>
-              <Link to="/" className="flex items-center gap-2 mb-4 top-20">
-                <span className="text-2xl font-bold text-primary">PCC</span>
-                <span className="text-sm text-primary-foreground/80">
-                  Precision Castparts Corp.
-                </span>
-              </Link>
+   <footer className="bg-foreground text-primary-foreground mt-40">
+  <div className="container mx-auto px-4 py-12 md:py-16">
+    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
+      {/* Company info */}
+      <div>
+ <Link to="/" className="flex items-center gap-2 mb-4 top-20">
+  {/* Logo Image */}
+  <img
+    src={Logo}
+    alt="ITOP Logo"
+    className="w-30 h-10 rounded-full object-cover border border-primary shadow-sm"
+  />
+
+  {/* Text */}
+  
+</Link>
+
+
               <p className="text-primary-foreground/70 text-sm leading-relaxed mb-6">
                 A global, diversified manufacturer of complex metal components and products 
                 for aerospace, power generation, and industrial applications.
@@ -130,7 +138,7 @@
           <div className="mt-12 pt-8 border-t border-primary-foreground/20">
             <div className="flex flex-col md:flex-row justify-between items-center gap-4">
               <p className="text-primary-foreground/60 text-sm">
-                © {new Date().getFullYear()} Precision Castparts Corp. All rights reserved.
+                © {new Date().getFullYear()} ITOP Precision . All rights reserved.
               </p>
               <div className="flex gap-6">
                 {footerLinks.legal.map((link) => (

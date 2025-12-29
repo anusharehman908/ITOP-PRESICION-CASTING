@@ -58,7 +58,11 @@ export const Header = () => {
              Zouping City, Shandong Pro, China.
             </span>
             <a
+<<<<<<< HEAD
               href="tel:8618054512559"
+=======
+              href="tel:+8618054512559"
+>>>>>>> 8dd2806 (New work added / feature update)
               className="flex items-center gap-1 hover:text-orange-500 transition"
             >
               <Phone className="h-4 w-4" />
@@ -89,7 +93,7 @@ export const Header = () => {
           <div className="flex items-center justify-between h-16 md:h-20">
             {/* LOGO */}
             <Link to="/" className="flex items-center gap-3">
-              <img src={logo} alt="PCC Logo" className="h-20 w-auto" />
+              <img src={logo} alt="PCC  Logo" className="h-20 w-auto" />
             </Link>
 
             {/* DESKTOP NAV */}

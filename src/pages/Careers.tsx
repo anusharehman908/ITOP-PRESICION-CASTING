@@ -22,7 +22,7 @@ const Careers = () => {
       <main>
         {/* Hero */}
         <section className="relative h-[40vh] md:h-[50vh]">
-          <img src={careersHero} alt="Careers at PCC" className="w-full h-full object-cover" />
+          <img src={careersHero} alt="Careers at ITOP" className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-foreground/60" />
           <div className="absolute inset-0 flex items-center">
             <div className="container mx-auto px-4">
@@ -46,9 +46,9 @@ const Careers = () => {
           <div className="container mx-auto px-4">
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               <div>
-                <h2 className="text-3xl font-bold text-foreground mb-6">Why Join PCC?</h2>
+                <h2 className="text-3xl font-bold text-foreground mb-6">Why Join ITOP?</h2>
                 <p className="text-lg text-muted-foreground mb-8">
-                  At PCC, you'll work on critical components that power aircraft, generate energy, and 
+                  At ITOP, you'll work on critical components that power aircraft, generate energy, and 
                   drive industrial innovation. We offer challenging careers, competitive benefits, and 
                   opportunities for growth across our global operations.
                 </p>

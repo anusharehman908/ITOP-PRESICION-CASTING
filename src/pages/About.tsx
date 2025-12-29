@@ -14,17 +14,17 @@ import story3 from '@/assets/about4.jpg';
 import story4 from '@/assets/about5.jpg';
 
 const features = [
-  " ( 1947) Cox Chipper Chain Small investment casting operation is established with 10 employees. PCC produces more than 10 million saw chain cutters before.",
+  " ( 1947) Cox Chipper Chain Small investment casting operation is established with 10 employees.ITOP produces more than 10 million saw chain cutters before.",
 
   "(1952) Founder Ed Cooley Ed Cooley Ed Cooley begins running the investment casting operation.",
 
   "(1953)First Location Precision Castparts is formed with Joseph Cox as owner and president; Cooley is GM with 20 employees. The original building is located on SE 13th, Portland, OR",
 
-  "(1955) PCC at SE Johnson Creek SE Johnson Creek PCC moves to its Johnson Creek facility (still in operation today) and grows to 40 employees.",
+  "(1955) ITOP at SE Johnson Creek SE Johnson Creek ITOP moves to its Johnson Creek facility (still in operation today) and grows to 40 employees.",
 
-  "(1957) PCC Purchased Ed Cooley and partners purchase PCC Cooley becomes PCC's first CEO and has 90 employees.",
+  "(1957) ITOP Purchased Ed Cooley and partners purchase ITOP Cooley becomes ITOP's first CEO and has 90 employees.",
 
-  "(1959) Hand Dipped Shell System Hand-Dipped Shell System PCC experiences a major breakthrough when it develops a new investment casting technology that allows for larger castings."
+  "(1959) Hand Dipped Shell System Hand-Dipped Shell System ITOP experiences a major breakthrough when it develops a new investment casting technology that allows for larger castings."
 ];
 
 const About = () => {
@@ -65,12 +65,12 @@ const About = () => {
         <section className="py-16 md:py-24">
           <div className="container mx-auto px-4 grid lg:grid-cols-2 gap-14 items-center">
             <motion.div variants={fadeUp} initial="hidden" whileInView="visible">
-              <h2 className="text-5xl font-bold mb-6">About <span className='text-orange-600'>PCC</span></h2>
+              <h2 className="text-5xl font-bold mb-6">About <span className='text-orange-600'>ITOP</span></h2>
               <p className="text-lg text-gray-700 mb-4">
-               PCC is the market leader in manufacturing large, complex structural investment castings, airfoil castings, forged components, aerostructures and highly engineered, critical fasteners for aerospace applications.  In addition, the Company is the leading producer of airfoil castings for the industrial gas turbine market.
+            ITOP is the market leader in manufacturing large, complex structural investment castings, airfoil castings, forged components, aerostructures and highly engineered, critical fasteners for aerospace applications.  In addition, the Company is the leading producer of airfoil castings for the industrial gas turbine market.
               </p>
               <p className="text-lg text-gray-700">
-                PCC also manufactures extruded seamless pipe, fittings, forgings, and clad products for power generation and oil & gas applications; commercial and military airframe aerostructures; and metal alloys and other materials to the casting and forging industries.
+             ITOP  also manufactures extruded seamless pipe, fittings, forgings, and clad products for power generation and oil & gas applications; commercial and military airframe aerostructures; and metal alloys and other materials to the casting and forging industries.
               </p>
             </motion.div>
 

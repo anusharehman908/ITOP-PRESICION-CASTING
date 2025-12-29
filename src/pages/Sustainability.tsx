@@ -148,15 +148,15 @@ const Sustainability = () => {
             <h2 className="text-3xl font-extrabold mb-4">Work Environment</h2>
             <p className="text-gray-700 text-lg mb-4 sm-text-2xl">
              Committed to Sustainability and Protecting the Environment
-            PCC is committed to advancing the sustainability of its businesses. These efforts are guided by  a Sustainability Council, a group consisting of operational and functional leadership.  Additionally, the council collaborates with many others throughout the company to guide, measure and communicate PCC’s progress.
+            ITOP is committed to advancing the sustainability of its businesses. These efforts are guided by  a Sustainability Council, a group consisting of operational and functional leadership.  Additionally, the council collaborates with many others throughout the company to guide, measure and communicate ITOP’s progress.
             <br />
             <br />
             Safeguarding the environment by reducing the impact of current and future operations through  innovation and technology.
-            PCC focuses on reducing its impact to the environment because it is the right thing to do and   because it is good business. Conserving natural resources and reusing materials improve overall production and provide a better working environment for team members.
+            ITOP focuses on reducing its impact to the environment because it is the right thing to do and   because it is good business. Conserving natural resources and reusing materials improve overall production and provide a better working environment for team members.
             </p>
             {readMore && (
               <p className="text-gray-700 text-lg mb-4">
-               PCC reduces its impact to the environment in several ways:
+               ITOP reduces its impact to the environment in several ways:
 
                 Maximizing the recycling of materials
                 Maximizing the use of nontoxic substances
