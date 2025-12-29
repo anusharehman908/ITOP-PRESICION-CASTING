@@ -53,29 +53,27 @@ export const Header = () => {
         <div className="container mx-auto px-4 py-2 flex justify-between items-center text-sm text-black">
           {/* LEFT */}
           <div className="flex items-center gap-4">
-            <span className="flex items-center gap-1 hover:text-orange-500 transition">
-              <MapPin className="h-4 w-4" />
-             Zouping City, Shandong Pro, China.
-            </span>
-            <a
-<<<<<<< HEAD
-              href="tel:8618054512559"
-=======
-              href="tel:+8618054512559"
->>>>>>> 8dd2806 (New work added / feature update)
-              className="flex items-center gap-1 hover:text-orange-500 transition"
-            >
-              <Phone className="h-4 w-4" />
-             +8618054512559
-            </a>
-            <a
-              href="mailto:castingandforging@yeah.net"
-              className="flex items-center gap-1 hover:text-orange-500 transition"
-            >
-              <Mail className="h-4 w-4" />
-              castingandforging@yeah.net
-            </a>
-          </div>
+  <span className="flex items-center gap-1 hover:text-orange-500 transition">
+    <MapPin className="h-4 w-4" />
+    Zouping City, Shandong Pro, China.
+  </span>
+
+  <a
+    href="tel:+8618054512559"
+    className="flex items-center gap-1 hover:text-orange-500 transition"
+  >
+    <Phone className="h-4 w-4" />
+    +8618054512559
+  </a>
+
+  <a
+    href="mailto:castingandforging@yeah.net"
+    className="flex items-center gap-1 hover:text-orange-500 transition"
+  >
+    <Mail className="h-4 w-4" />
+    castingandforging@yeah.net
+  </a>
+</div>
 
           {/* RIGHT */}
           <div className="flex gap-3">
@@ -93,7 +91,7 @@ export const Header = () => {
           <div className="flex items-center justify-between h-16 md:h-20">
             {/* LOGO */}
             <Link to="/" className="flex items-center gap-3">
-              <img src={logo} alt="PCC  Logo" className="h-20 w-auto" />
+              <img src={logo} alt="ITOP  Logo" className="h-20 w-auto" />
             </Link>
 
             {/* DESKTOP NAV */}
