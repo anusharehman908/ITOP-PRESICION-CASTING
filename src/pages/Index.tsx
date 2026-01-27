@@ -1,7 +1,5 @@
 import { Header } from '@/components/Header';
-// import { HeroSlider } from '@/components/HeroSlider';
 
-// import { StatsSection } from '@/components/StatsSection';
 import { CTASection } from '@/components/CTASection';
 import { Footer } from '@/components/Footer';
 import HeroSlider from '@/components/HeroSlider';

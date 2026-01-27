@@ -5,9 +5,9 @@ import { useNavigate } from "react-router-dom";
 import { motion } from "framer-motion";
 
 // Image imports
-import bannerImg from "@/assets/invesmentbanner.jpg"; // banner top
+import bannerImg from "@/assets/invesmentimg.png"; // banner top
 import investmentCastImg from "@/assets/prodetails1.png"; // product image
-import statsImg from "@/assets/invesmentpage.png"; // stats image
+import statsImg from "@/assets/investimg.png"; // stats image
 
 const InvestmentCast = () => {
   const navigate = useNavigate();
@@ -40,7 +40,7 @@ const InvestmentCast = () => {
           className="w-full h-full object-cover rounded-b-lg"
         />
         <div className="absolute inset-0 bg-orange-400 bg-opacity-40 flex items-center justify-center">
-          <h1 className="text-white text-3xl sm:text-4xl md:text-5xl font-bold tracking-wide text-center px-4">
+          <h1 className="text-black text-3xl sm:text-4xl md:text-5xl font-bold tracking-wide text-center px-4 border-b-4 border-orange-500 inline-block pb-2">
             Investment Casting
           </h1>
         </div>
@@ -66,7 +66,7 @@ const InvestmentCast = () => {
               <h2 className="text-sm title-font text-gray-500 tracking-widest">
                 INVESTMENT CAST
               </h2>
-              <h1 className="text-gray-900 text-2xl sm:text-3xl md:text-4xl title-font font-medium mb-3">
+              <h1 className="text-gray-900 text-2xl sm:text-3xl md:text-4xl title-font font-bold mb-3 border-b-2 border-orange-400 inline-block pb-2">
                 Precision Investment Cast Product
               </h1>
 
@@ -118,7 +118,7 @@ const InvestmentCast = () => {
       <section className="text-gray-600 body-font">
         <div className="container px-4 sm:px-5 py-12 mx-auto flex flex-wrap">
           <div className="w-full mb-8">
-            <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-10 text-center">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-10 text-center border-b-4 border-orange-400 inline-block pb-3">
               <span className="text-orange-400">Applications</span>{" "}
               <span className="text-gray-900">Overview</span>
             </h1>
@@ -133,66 +133,67 @@ const InvestmentCast = () => {
             viewport={{ once: true }}
           >
             <div className="w-full">
-              <h2 className="title-font text-2xl sm:text-2xl mb-2 text-gray-900">
-                Aerospace Applications
+              <h2 className="title-font text-2xl sm:text-2xl mb-2 text-gray-900 border-b-2 border-orange-300 inline-block pb-1">
+                Aerospace Components by ITOP Precision Casting
               </h2>
               <p className="leading-relaxed text-gray-700">
-                Compressor Rear Frame, Diffuser, Fan Frame, Intermediate Case, Low Pressure Turbine Shroud, Outlet Guide Valve, Sump Housing, PTO Housing, Swirler, Swozzle, Turbine Exhaust Case, Aircraft Doors, Burner Domes, High-Pressure Turbine Airfoils, Low-Pressure Turbine Airfoils
+                ITOP Precision Casting manufactures high-precision components for aerospace applications, including compressor frames, turbine shrouds, airfoils, housings, valves, exhaust cases, aircraft structural parts, and high-temperature engine components.
               </p>
 
-              <h2 className="title-font text-2xl sm:text-3xl mt-6 mb-2 text-gray-900">
-                Power Applications
+              <h2 className="title-font text-2xl sm:text-2xl mt-6 mb-2 text-gray-900 border-b-2 border-orange-300 inline-block pb-1">
+                Power & Energy Solutions by ITOP Precision Casting
               </h2>
               <p className="leading-relaxed text-gray-700">
-                ITOP manufactures extruded seamless pipe, fittings, and forgings for power generation and oil & gas applications. High-Pressure Blades and Vanes
+                ITOP supplies precision-engineered castings, seamless pipes, fittings, forgings, and high-pressure blades and vanes for power generation and oil & gas applications, ensuring strength, reliability, and performance under extreme conditions.
               </p>
 
-              <h2 className="title-font text-2xl sm:text-3xl mt-6 mb-2 text-gray-900">
-                Industrial Applications
+              <h2 className="title-font text-2xl sm:text-2xl mt-6 mb-2 text-gray-900 border-b-2 border-orange-300 inline-block pb-1">
+                Industrial & Advanced Technology Castings by ITOP
               </h2>
               <p className="leading-relaxed text-gray-700">
-                ITOP is a leading producer of medical castings, Formula One components, and parts for the US Space Program. Impellers, Medical Prosthetics, Spinners
+                ITOP is a trusted manufacturer of precision castings for industrial and advanced technology sectors, including medical components, motorsport parts, aerospace support systems, impellers, prosthetics, and high-performance rotating components.
               </p>
-            </div>
 
-            {/* Stats */}
-            <div className="flex flex-wrap gap-4 mt-6">
-              <div className="p-4 sm:w-1/2 lg:w-1/4 w-1/2 bg-white shadow rounded-lg text-center">
-                <h2 className="title-font font-medium text-2xl sm:text-3xl text-gray-900">2.7K</h2>
-                <p className="leading-relaxed text-gray-600">Users</p>
-              </div>
-              <div className="p-4 sm:w-1/2 lg:w-1/4 w-1/2 bg-white shadow rounded-lg text-center">
-                <h2 className="title-font font-medium text-2xl sm:text-3xl text-gray-900">1.8K</h2>
-                <p className="leading-relaxed text-gray-600">Subscribers</p>
-              </div>
-             
-              <div className="p-4 sm:w-1/2 lg:w-1/4 w-1/2 bg-white shadow rounded-lg text-center">
-                <h2 className="title-font font-medium text-2xl sm:text-3xl text-gray-900">4</h2>
-                <p className="leading-relaxed text-gray-600">Products</p>
+              {/* Stats */}
+              <div className="flex flex-wrap gap-4 mt-6">
+                <div className="p-4 sm:w-1/2 lg:w-1/4 w-1/2 bg-white shadow rounded-lg text-center">
+                  <h2 className="title-font font-medium text-2xl sm:text-3xl text-gray-900">2.7K</h2>
+                  <p className="leading-relaxed text-gray-600">Users</p>
+                </div>
+                <div className="p-4 sm:w-1/2 lg:w-1/4 w-1/2 bg-white shadow rounded-lg text-center">
+                  <h2 className="title-font font-medium text-2xl sm:text-3xl text-gray-900">1.8K</h2>
+                  <p className="leading-relaxed text-gray-600">Subscribers</p>
+                </div>
+                <div className="p-4 sm:w-1/2 lg:w-1/4 w-1/2 bg-white shadow rounded-lg text-center">
+                  <h2 className="title-font font-medium text-2xl sm:text-3xl text-gray-900">4</h2>
+                  <p className="leading-relaxed text-gray-600">Products</p>
+                </div>
               </div>
             </div>
           </motion.div>
 
-          {/* Stats Image */}
-          <motion.div
-            className="lg:w-1/2 sm:w-1/3 w-full rounded-lg overflow-hidden mt-6 sm:mt-0"
-            variants={fadeInUp}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true }}
-          >
-            <img
-              className="object-cover object-center w-full h-full rounded-lg"
-              src={statsImg}
-              alt="stats"
-            />
-          </motion.div>
-        </div>
-      </section>
+          {/* Stats Image (Height Short) */}
+         <motion.div
+  className="lg:w-1/2 sm:w-1/3 w-full rounded-lg overflow-hidden mt-6 sm:mt-0 h-64 sm:h-80 md:h-96"
+  variants={fadeInUp}
+  initial="hidden"
+  whileInView="visible"
+  viewport={{ once: true }}
+>
+  <img
+    className="object-cover object-center w-full h-full rounded-lg"
+    src={statsImg}
+    alt="stats"
+  />
+</motion.div>
 
-      <Footer />
-    </>
-  );
-};
+          
+                  </div>
+                </section>
+          <Footer />
+              
+              </>
+            );
+          };
 
 export default InvestmentCast;

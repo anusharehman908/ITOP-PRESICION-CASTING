@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 
 // Image imports
 import bannerImg from "@/assets/steelbanner.png";
-import forgedProductImg from "@/assets/prodetails5.png";
+import forgedProductImg from "@/assets/pro5.png";
 import statsImg from "@/assets/steel2.png";
 
 const Steel = () => {
@@ -30,7 +30,7 @@ const Steel = () => {
         />
         <div className="absolute inset-0 bg-orange-400 bg-opacity-40 flex items-center justify-center">
           <motion.h1
-            className="text-white text-3xl sm:text-4xl md:text-5xl font-bold tracking-wide text-center px-4"
+            className="text-black text-3xl sm:text-4xl md:text-5xl font-bold tracking-wide text-center px-4"
             initial={{ y: -20, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ duration: 1 }}
@@ -72,7 +72,7 @@ const Steel = () => {
               <h2 className="text-sm title-font text-gray-500 tracking-widest">
                Steel Products Overview
               </h2>
-              <h1 className="text-gray-900 text-2xl sm:text-3xl md:text-4xl title-font font-medium mb-3">
+              <h1 className="text-gray-900 text-2xl sm:text-3xl md:text-4xl title-font font-bold mb-3">
                 Precision Steel Components
               </h1>
 
@@ -138,81 +138,84 @@ ITOP Precision Casting Steel Products are engineered for industrial, automotive,
             </motion.h1>
           </div>
 
-          {/* Text Content */}
-          <motion.div
-            className="flex flex-wrap lg:w-1/2 sm:w-2/3 content-start sm:pr-10 gap-6"
-            initial={{ y: 50, opacity: 0 }}
-            whileInView={{ y: 0, opacity: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
-          >
-            <div className="w-full">
-            <h2 className="title-font text-2xl sm:text-2xl mb-2 text-gray-900">
-  Key Features:
-</h2>
-<p className="leading-relaxed text-gray-700">
-  High-strength carbon and alloy steels for maximum durability
-  <br />
-  Superior wear, corrosion, and heat resistance for industrial applications
-  <br />
-  Precise dimensional tolerances for consistent quality
-  <br />
-  Advanced surface treatments to enhance performance and longevity
-  <br />
-  Supports small-batch and large-scale production efficiently
-  <br />
-  Customizable sizes and shapes to meet specific project requirements
-</p>
+       <motion.div
+  className="flex flex-wrap lg:w-1/2 sm:w-2/3 content-start sm:pr-10 gap-6"
+  initial={{ y: 50, opacity: 0 }}
+  whileInView={{ y: 0, opacity: 1 }}
+  viewport={{ once: true }}
+  transition={{ duration: 0.8 }}
+>
+  <div className="w-full">
+    {/* Key Features */}
+    <h2 className="title-font text-2xl sm:text-2xl mb-2 text-gray-900">
+      Key Features of ITOP Precision Castings
+    </h2>
+    <p className="leading-relaxed text-gray-700">
+      • High-strength <strong>carbon and alloy steels</strong> for maximum durability
+      <br />
+      • Superior <strong>wear, corrosion, and heat resistance</strong> for demanding industrial applications
+      <br />
+      • <strong>Precise dimensional tolerances</strong> ensuring consistent quality
+      <br />
+      • Advanced <strong>surface treatments</strong> to enhance performance and longevity
+      <br />
+      • Efficient support for <strong>small-batch and large-scale production</strong>
+      <br />
+      • <strong>Customizable sizes and shapes</strong> to meet specific project requirements
+    </p>
 
-<h2 className="title-font text-2xl sm:text-3xl mt-6 mb-2 text-gray-900">
-  Applications:
-</h2>
-<p className="leading-relaxed text-gray-700">
-  Automotive: Engine blocks, chassis components, gears, shafts
-  <br />
-  Construction: Structural steel, beams, reinforced frameworks
-  <br />
-  Industrial: Machinery components, press parts, hydraulic systems
-  <br />
-  Energy & Oil/Gas: Pipelines, fittings, high-pressure valves
-  <br />
-  Infrastructure: Bridges, heavy-duty fasteners, load-bearing structures
-</p>
+    {/* Applications */}
+    <h2 className="title-font text-2xl sm:text-2xl mt-6 mb-2 text-gray-900">
+      Applications of ITOP Precision Castings
+    </h2>
+    <p className="leading-relaxed text-gray-700">
+      <strong>Automotive:</strong> Engine blocks, chassis components, gears, shafts
+      <br />
+      <strong>Construction:</strong> Structural steel, beams, reinforced frameworks
+      <br />
+      <strong>Industrial:</strong> Machinery components, press parts, hydraulic systems
+      <br />
+      <strong>Energy & Oil/Gas:</strong> Pipelines, fittings, high-pressure valves
+      <br />
+      <strong>Infrastructure:</strong> Bridges, heavy-duty fasteners, load-bearing structures
+    </p>
 
-<h2 className="title-font text-2xl sm:text-3xl mt-6 mb-2 text-gray-900">
-  Technical Specifications / Highlights
-</h2>
-<p className="leading-relaxed text-gray-700">
-  Material Grades: Carbon steel, alloy steel, stainless steel
-  <br />
-  Production Volume: Small-batch prototyping to high-volume orders
-  <br />
-  Surface Finish: Polished, coated, machined, or heat-treated as needed
-  <br />
-  Compliance: Meets international standards (ASTM, ISO, EN)
-  <br />
-  Performance: Engineered for tensile strength, fatigue resistance, and impact durability
-</p>
+    {/* Technical Specifications / Highlights */}
+    <h2 className="title-font text-2xl sm:text-2xl mt-6 mb-2 text-gray-900">
+      Technical Specifications / Highlights
+    </h2>
+    <p className="leading-relaxed text-gray-700">
+      • <strong>Material Grades:</strong> Carbon steel, alloy steel, stainless steel
+      <br />
+      • <strong>Production Volume:</strong> From small-batch prototyping to high-volume orders
+      <br />
+      • <strong>Surface Finish:</strong> Polished, coated, machined, or heat-treated as required
+      <br />
+      • <strong>Compliance:</strong> Meets international standards (ASTM, ISO, EN)
+      <br />
+      • <strong>Performance:</strong> Engineered for tensile strength, fatigue resistance, and impact durability
+    </p>
+  </div>
+</motion.div>
 
-            </div>
-          </motion.div>
 
-          {/* Stats Image */}
-          <motion.div
-            className="lg:w-1/2 sm:w-1/3 w-full rounded-lg overflow-hidden mt-6 sm:mt-0 flex justify-center items-center"
-            initial={{ scale: 0.9, opacity: 0 }}
-            whileInView={{ scale: 1, opacity: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
-          >
-            <motion.img
-              className="object-cover object-center w-full h-full rounded-lg shadow-lg"
-              src={statsImg}
-              alt="Forged Products Stats"
-              whileHover={{ scale: 1.05 }}
-              transition={{ duration: 0.5 }}
-            />
-          </motion.div>
+ {/* Stats Image */}
+<motion.div
+  className="lg:w-1/2 sm:w-1/3 w-full rounded-lg overflow-hidden mt-20 sm:mt-24 md:mt-28 flex justify-center items-start" // aur neeche shift
+  initial={{ scale: 0.9, opacity: 0 }}
+  whileInView={{ scale: 1, opacity: 1 }}
+  viewport={{ once: true }}
+  transition={{ duration: 0.8 }}
+>
+  <motion.img
+    className="object-cover object-center w-full h-64 sm:h-72 md:h-80 rounded-lg shadow-lg" // height chhoti
+    src={statsImg}
+    alt="Forged Products Stats"
+    whileHover={{ scale: 1.05 }}
+    transition={{ duration: 0.5 }}
+  />
+</motion.div>
+
         </div>
       </section>
 

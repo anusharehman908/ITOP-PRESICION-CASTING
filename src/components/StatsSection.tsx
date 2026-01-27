@@ -2,19 +2,19 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { useNavigate } from "react-router-dom";
-import backgroundImg from "@/assets/forged-products.jpg"; // <-- Import your background image
+import backgroundImg from "@/assets/susbg.png"; // <-- Import your background image
 
 /* ===== CARD DATA ===== */
 const cards = [
   {
     title: "ITOP Culture",
-    desc: "ITOP Precision . (ITOP) is a world-class, global manufacturing organization relentless ",
+    desc: "ITOP Precision Casting is a global manufacturing company focused on innovation, precision, and quality excellence.",
     link: "/about",
     icon: <path d="M22 12h-4l-3 9L9 3l-3 9H2" />,
   },
   {
     title: "Work Environment",
-    desc: "The Company is committed to recruiting, training, and promoting employees who rise to these challenges.",
+    desc: "We provide a safe, inclusive, and growth-driven work environment supported by continuous training and teamwork.",
     link: "/operations/heavyforging",
     icon: (
       <>
@@ -26,7 +26,7 @@ const cards = [
   },
   {
     title: "Production Facilities",
-    desc: "Each of our production facilities operates as its own business unit, ",
+    desc: "Our advanced production facilities operate independently to ensure efficiency, quality, and precision at every stage.",
     link: "/sustainability",
     icon: (
       <>
@@ -37,19 +37,19 @@ const cards = [
   },
   {
     title: "Ethical Standards",
-    desc: "All ITOP Presicion  employees share responsibility to maintain the highest legal and ethical standards",
+    desc: "ITOP follows the highest legal and ethical standards, ensuring integrity and transparency in all operations.",
     link: "/public-relations",
     icon: <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1zM4 22v-7" />,
   },
   {
     title: "Safeguarding",
-    desc: " the environment by reducing the impact of current and future operations through  .",
+    desc: " We minimize environmental impact through responsible manufacturing and sustainable practices. .",
     link: "/operations/forged",
     icon: <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />,
   },
   {
     title: "ITOP reduces",
-    desc: "Maximizing the recycling of materials Maximizing the use of nontoxic substances.",
+    desc: "ITOP maximizes recycling, uses non-toxic materials, and improves energy efficiency to support sustainable production.",
     link: "/operations/metals",
     icon: <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />,
   },
@@ -81,7 +81,7 @@ export default function StatsSection() {
          Sustainability
           </h1>
           <p className="lg:w-1/2 w-full leading-relaxed text-gray-200">
-           PCC is committed to advancing the sustainability of its businesses. These efforts are guided by a Sustainability Council, a group consisting of operational and functional leadership. Additionally, the council collaborates with many others throughout the company to guide, measure and communicate PCC’s progress.
+          ITOP Precision Casting is committed to advancing sustainability across its operations. Our efforts are guided by a dedicated Sustainability Council that works with leadership teams to monitor progress, implement responsible practices, and communicate our sustainability initiatives across the organization.
           </p>
         </motion.div>
 

@@ -10,11 +10,11 @@ import sustainabilityHero from '@/assets/Sustainability2.jpg';
 import heroImage from '@/assets/about2.jpg';
 
 import gallery1 from '@/assets/Sustainability4.jpg';
-import gallery2 from '@/assets/Sustainability5.jpg';
-import gallery3 from '@/assets/Sustainability6.jpg';
-import gallery4 from '@/assets/Sustainability7.jpg';
-import gallery5 from '@/assets/Sustainability8.jpg';
-import gallery6 from '@/assets/Sustainability9.jpg';
+import gallery2 from '@/assets/sus1.jpg';
+import gallery3 from '@/assets/sus2.jpg';
+import gallery4 from '@/assets/sus3.jpg';
+import gallery5 from '@/assets/sus4.jpg';
+import gallery6 from '@/assets/sus5.jpg';
 
 /* ===== Brand Logos ===== */
 import brand1 from '@/assets/logos.jfif';
@@ -46,13 +46,29 @@ const images = [
   { img: gallery5, title: 'Water Conservation', desc: 'Transparent community engagement.' },
   { img: gallery6, title: 'Community Support', desc: '100% renewable energy usage.' },
 ];
-
 const initiatives = [
-  { icon: Leaf, title: 'Environmental Stewardship', description: 'Reducing environmental impact.' },
-  { icon: Recycle, title: 'Waste Reduction', description: 'Recycling & minimization.' },
-  { icon: Zap, title: 'Energy Efficiency', description: 'Efficient technologies.' },
-  { icon: Users, title: 'Community Engagement', description: 'Empowering communities.' },
+  { 
+    icon: Leaf, 
+    title: 'Eco-Friendly Casting', 
+    description: 'Implementing advanced, low-impact precision casting techniques to minimize environmental footprint.' 
+  },
+  { 
+    icon: Recycle, 
+    title: 'Waste & Material Optimization', 
+    description: 'Reducing scrap, recycling materials, and ensuring responsible disposal in all manufacturing processes.' 
+  },
+  { 
+    icon: Zap, 
+    title: 'Energy Efficiency', 
+    description: 'Optimizing energy usage in production and facility operations for lower emissions and cost savings.' 
+  },
+  { 
+    icon: Users, 
+    title: 'Community & Supplier Engagement', 
+    description: 'Collaborating with suppliers and local communities to promote sustainable practices and ethical sourcing.' 
+  },
 ];
+
 
 const brandLogos = [brand1, brand2, brand3, brand4, brand5, brand6];
 
@@ -107,7 +123,7 @@ const Sustainability = () => {
           whileInView="visible"
           viewport={{ once: true }}
         >
-          <div className="container mx-auto px-4 grid md:grid-cols-2 gap-8">
+          <div className="container mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-8">
             {initiatives.map((item) => {
               const Icon = item.icon;
               return (
@@ -129,44 +145,69 @@ const Sustainability = () => {
           </div>
         </motion.section>
 
-        {/* ================= ABOUT ================= */}
+        {/* ================= ABOUT / SUSTAINABILITY ================= */}
         <motion.section
           className="container mx-auto px-5 py-24 flex flex-col md:flex-row items-center gap-10"
           variants={fadeUp}
           whileInView="visible"
           viewport={{ once: true }}
         >
-          <div className="flex-1 overflow-hidden rounded-lg shadow">
+          {/* Image */}
+          <div className="flex-1 overflow-hidden rounded-lg shadow-lg">
             <motion.img
               src={heroImage}
+              alt="ITOP Precision Casting Work Environment"
               className="w-full h-full object-cover"
               whileHover={{ scale: 1.05 }}
+              transition={{ duration: 0.5 }}
             />
           </div>
 
+          {/* Content */}
           <div className="flex-1">
-            <h2 className="text-3xl font-extrabold mb-4">Work Environment</h2>
-            <p className="text-gray-700 text-lg mb-4 sm-text-2xl">
-             Committed to Sustainability and Protecting the Environment
-            ITOP is committed to advancing the sustainability of its businesses. These efforts are guided by  a Sustainability Council, a group consisting of operational and functional leadership.  Additionally, the council collaborates with many others throughout the company to guide, measure and communicate ITOP’s progress.
-            <br />
-            <br />
-            Safeguarding the environment by reducing the impact of current and future operations through  innovation and technology.
-            ITOP focuses on reducing its impact to the environment because it is the right thing to do and   because it is good business. Conserving natural resources and reusing materials improve overall production and provide a better working environment for team members.
-            </p>
-            {readMore && (
-              <p className="text-gray-700 text-lg mb-4">
-               ITOP reduces its impact to the environment in several ways:
+            <h2 className="text-3xl font-extrabold mb-4">
+              Work <span className="text-orange-600">Environment</span>
+            </h2>
 
-                Maximizing the recycling of materials
-                Maximizing the use of nontoxic substances
-                Minimizing the creation of waste, including hazardous waste, and disposing of all waste in a safe and responsible manner
-                Minimizing the impact of facility operations on the quality of air, water, and land Evaluating ways to reduce material usage and conserve energy and water resources
-              </p>
+            <h2 className="text-2xl font-extrabold mb-6">
+              Commitment to Sustainability
+            </h2>
+
+            <p className="text-gray-700 text-lg sm:text-xl mb-4 leading-relaxed">
+              At <strong>ITOP Precision Casting</strong>, sustainability is at the heart of our business strategy and long-term vision. We are committed to delivering high-quality industrial and precision casting solutions while minimizing environmental impact.  
+              Our sustainability initiatives are guided by the <strong>ITOP Sustainability Council</strong>, a cross-functional leadership team representing operations, production, quality control, and corporate management. This council collaborates across departments to monitor, enhance, and continuously improve our environmental performance.
+              <br /><br />
+              <strong>Our Sustainability Focus Areas:</strong>
+              <br />
+              <strong>Energy Efficiency & Emissions Reduction:</strong>  
+              We optimize precision casting and manufacturing processes to reduce energy consumption and carbon emissions, contributing to global environmental goals.
+            </p>
+
+            {readMore && (
+              <div className="text-gray-700 text-lg sm:text-xl mb-4 leading-relaxed space-y-4">
+                <p>
+                  <strong>Responsible Manufacturing:</strong>  
+                  ITOP Precision Casting follows environmentally responsible production practices, ensuring efficient use of raw materials, minimizing waste, and full compliance with environmental regulations.
+                </p>
+                <p>
+                  <strong>Sustainable Supply Chain:</strong>  
+                  We collaborate with suppliers and partners who share our commitment to ethical sourcing, environmental protection, and sustainable development.
+                </p>
+                <p>
+                  <strong>Compliance & Continuous Improvement:</strong>  
+                  Our operations comply with national and international environmental standards. Regular audits and performance reviews help us track progress and drive continuous improvement.
+                </p>
+                <p>
+                  <strong>Precision Casting Innovation:</strong>  
+                  At ITOP Precision Casting, we integrate advanced, eco-friendly casting technologies to produce high-precision components with minimal environmental footprint. Our innovative processes ensure efficiency, durability, and sustainability in every product.
+                </p>
+              </div>
             )}
+
+            {/* Toggle Button */}
             <button
               onClick={() => setReadMore(!readMore)}
-              className="px-6 py-2 border border-orange-500 text-orange-500 rounded-full hover:bg-orange-500 hover:text-white transition"
+              className="px-6 py-2 mt-2 border border-orange-500 text-orange-500 rounded-full hover:bg-orange-500 hover:text-white transition-colors duration-300"
             >
               {readMore ? 'Read Less' : 'Read More'}
             </button>
@@ -214,7 +255,7 @@ const Sustainability = () => {
         >
           <div className="flex flex-wrap -m-2">
             {images.map((item, index) => (
-              <motion.div key={index} variants={fadeUp} className="w-1/2 md:w-1/3 p-2">
+              <motion.div key={index} variants={fadeUp} className="w-full md:w-1/3 p-2">
                 <img
                   src={item.img}
                   className="w-full h-56 object-cover rounded-lg"

@@ -5,9 +5,9 @@ import { useNavigate } from "react-router-dom";
 import { motion } from "framer-motion";
 
 // Image imports
-import bannerImg from "@/assets/forgedbanner.png";
-import forgedProductImg from "@/assets/prodetails2.jpg";
-import statsImg from "@/assets/investment-casting.jpg";
+import bannerImg from "@/assets/forgedbg.png";
+import forgedProductImg from "@/assets/pro2.png";
+import statsImg from "@/assets/forgedimg.png";
 
 const ForgedProducts = () => {
   const navigate = useNavigate();
@@ -30,12 +30,12 @@ const ForgedProducts = () => {
         />
         <div className="absolute inset-0 bg-orange-400 bg-opacity-40 flex items-center justify-center">
           <motion.h1
-            className="text-white text-3xl sm:text-4xl md:text-5xl font-bold tracking-wide text-center px-4"
+            className="text-black text-3xl sm:text-4xl md:text-5xl font-bold tracking-wide text-center px-4"
             initial={{ y: -20, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ duration: 1 }}
           >
-            Forged Products
+            Forged  Products
           </motion.h1>
         </div>
       </motion.div>
@@ -72,7 +72,7 @@ const ForgedProducts = () => {
               <h2 className="text-sm title-font text-gray-500 tracking-widest">
                 FORGED PRODUCTS
               </h2>
-              <h1 className="text-gray-900 text-2xl sm:text-3xl md:text-4xl title-font font-medium mb-3">
+              <h1 className="text-gray-900 text-2xl sm:text-3xl md:text-4xl title-font font-bold mb-3">
                 Precision Forged Components
               </h1>
 
@@ -137,75 +137,78 @@ const ForgedProducts = () => {
           </div>
 
           {/* Text Content */}
-          <motion.div
-            className="flex flex-wrap lg:w-1/2 sm:w-2/3 content-start sm:pr-10 gap-6"
-            initial={{ y: 50, opacity: 0 }}
-            whileInView={{ y: 0, opacity: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
-          >
-            <div className="w-full">
-              <h2 className="title-font text-2xl sm:text-2xl mb-2 text-gray-900">
-                Key Features:
-              </h2>
-              <p className="leading-relaxed text-gray-700">
-                High strength and durability under extreme conditions
-                <br />
-                Superior surface finish with minimal machining required
-                <br />
-                Wide range of sizes and shapes available
-                <br />
-                Supports both small-batch and large-scale production
-                <br />
-                Cost-effective for medium to high volume orders
-                <br />
-                Enhanced safety and reliability for critical applications
-              </p>
+        <motion.div
+  className="flex flex-wrap lg:w-1/2 sm:w-2/3 content-start sm:pr-10 gap-6"
+  initial={{ y: 50, opacity: 0 }}
+  whileInView={{ y: 0, opacity: 1 }}
+  viewport={{ once: true }}
+  transition={{ duration: 0.8 }}
+>
+  <div className="w-full">
+    <h2 className="title-font text-2xl sm:text-2xl mb-2 text-gray-900">
+      Key Features of ITOP Precision Castings
+    </h2>
+    <p className="leading-relaxed text-gray-700">
+      • Exceptional strength and durability, performing reliably under extreme conditions
+      <br />
+      • Superior surface finish, minimizing the need for additional machining
+      <br />
+      • Wide variety of sizes, shapes, and custom configurations available
+      <br />
+      • Flexible production capabilities, supporting both small-batch and large-scale orders
+      <br />
+      • Cost-efficient solutions for medium to high-volume production
+      <br />
+      • Enhanced safety and reliability, ideal for critical and high-performance applications
+    </p>
 
-              <h2 className="title-font text-2xl sm:text-3xl mt-6 mb-2 text-gray-900">
-                Applications:
-              </h2>
-              <p className="leading-relaxed text-gray-700">
-                Automotive Applications: Gears, crankshafts, connecting rods, axle shafts, wheel hubs
-                <br />
-                Aerospace Applications: Landing gear components, turbine shafts, structural brackets
-                <br />
-                Industrial Applications: Valve bodies, press parts, hydraulic components, heavy-duty machinery parts
-                <br />
-                Oil & Gas Applications: High-pressure fittings, flanges, couplings
-              </p>
+    <h2 className="title-font text-2xl sm:text-2xl mt-6 mb-2 text-gray-900">
+      Applications of ITOP Precision Castings
+    </h2>
+    <p className="leading-relaxed text-gray-700">
+      <strong>Automotive Applications:</strong> Gears, crankshafts, connecting rods, axle shafts, wheel hubs
+      <br />
+      <strong>Aerospace Applications:</strong> Landing gear components, turbine shafts, structural brackets
+      <br />
+      <strong>Industrial Applications:</strong> Valve bodies, press parts, hydraulic components, heavy-duty machinery components
+      <br />
+      <strong>Oil & Gas Applications:</strong> High-pressure fittings, flanges, couplings, and critical pipeline components
+    </p>
 
-              <h2 className="title-font text-2xl sm:text-3xl mt-6 mb-2 text-gray-900">
-                Oil & Gas Applications
-              </h2>
-              <p className="leading-relaxed text-gray-700">
-                Products Manufactured: 150+ types
-                <br />
-                Clients Served: 120+ global clients
-                <br />
-                Material Grades Supported: 20+ alloys
-                <br />
-                Production Volume: 50K+ units per year
-              </p>
-            </div>
-          </motion.div>
+    <h2 className="title-font text-2xl sm:text-2xl mt-6 mb-2 text-gray-900">
+      Oil & Gas Solutions by ITOP Precision Casting
+    </h2>
+    <p className="leading-relaxed text-gray-700">
+      • <strong>Products Manufactured:</strong> Over 150 specialized casting types
+      <br />
+      • <strong>Clients Served:</strong> Trusted by 120+ global clients
+      <br />
+      • <strong>Material Grades Supported:</strong> 20+ high-performance alloys
+      <br />
+      • <strong>Annual Production Volume:</strong> 50,000+ units, ensuring timely and reliable delivery
+    </p>
+  </div>
+</motion.div>
+
 
           {/* Stats Image */}
-          <motion.div
-            className="lg:w-1/2 sm:w-1/3 w-full rounded-lg overflow-hidden mt-6 sm:mt-0 flex justify-center items-center"
-            initial={{ scale: 0.9, opacity: 0 }}
-            whileInView={{ scale: 1, opacity: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
-          >
-            <motion.img
-              className="object-cover object-center w-full h-full rounded-lg shadow-lg"
-              src={statsImg}
-              alt="Forged Products Stats"
-              whileHover={{ scale: 1.05 }}
-              transition={{ duration: 0.5 }}
-            />
-          </motion.div>
+        <motion.div
+  className="lg:w-1/2 sm:w-1/3 w-full rounded-lg overflow-hidden flex justify-center items-center 
+             h-64 sm:h-80 md:h-96 mt-10 sm:mt-12 md:mt-36"
+  initial={{ scale: 0.9, opacity: 0 }}
+  whileInView={{ scale: 1, opacity: 1 }}
+  viewport={{ once: true }}
+  transition={{ duration: 0.8 }}
+>
+  <motion.img
+    className="object-cover object-center w-full h-full rounded-lg shadow-lg"
+    src={statsImg}
+    alt="Forged Products Stats"
+    whileHover={{ scale: 1.05 }}
+    transition={{ duration: 0.5 }}
+  />
+</motion.div>
+
         </div>
       </section>
 

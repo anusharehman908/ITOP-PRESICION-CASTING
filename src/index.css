@@ -2,7 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-
+/* ==================== BASE ==================== */
 @layer base {
   :root {
     --background: 0 0% 100%;
@@ -99,14 +99,20 @@
   }
 }
 
+/* ==================== GLOBAL STYLES ==================== */
 @layer base {
+  /* Apply border color globally */
   * {
     @apply border-border;
   }
 
-  body {
+  body, html {
     @apply bg-background text-foreground font-sans antialiased;
     font-family: 'Inter', sans-serif;
+    
+    /* FIX: Prevent horizontal scroll */
+    overflow-x: hidden;
+    width: 100%;
   }
 
   h1, h2, h3, h4, h5, h6 {
@@ -115,6 +121,7 @@
   }
 }
 
+/* ==================== UTILITIES ==================== */
 @layer utilities {
   .text-gradient {
     @apply bg-clip-text text-transparent;

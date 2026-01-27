@@ -6,8 +6,8 @@ import { motion } from "framer-motion";
 
 // Image imports
 import bannerImg from "@/assets/metalsbanner.png";
-import forgedProductImg from "@/assets/prodetails3.png";
-import statsImg from "@/assets/metals2.png";
+import forgedProductImg from "@/assets/pro3.png";
+import statsImg from "@/assets/pro6.png";
 
 const Metals = () => {
   const navigate = useNavigate();
@@ -30,7 +30,7 @@ const Metals = () => {
         />
         <div className="absolute inset-0 bg-orange-400 bg-opacity-40 flex items-center justify-center">
           <motion.h1
-            className="text-white text-3xl sm:text-4xl md:text-5xl font-bold tracking-wide text-center px-4"
+            className="text-black text-3xl sm:text-4xl md:text-5xl font-bold tracking-wide text-center px-4"
             initial={{ y: -20, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ duration: 1 }}
@@ -72,7 +72,7 @@ const Metals = () => {
               <h2 className="text-sm title-font text-gray-500 tracking-widest">
                 Metals PRODUCTS
               </h2>
-              <h1 className="text-gray-900 text-2xl sm:text-3xl md:text-4xl title-font font-medium mb-3">
+              <h1 className="text-gray-900 text-2xl sm:text-3xl md:text-4xl title-font font-bold mb-3">
                 Precision Metals Components
               </h1>
 
@@ -95,7 +95,7 @@ const Metals = () => {
               </div>
 
               <p className="leading-relaxed text-gray-700">
-Our Metals Products are manufactured from high-quality ferrous and non-ferrous alloys using advanced production techniques, ensuring strength, durability, and precision. These products are engineered for industrial, automotive, aerospace, and construction applications where reliability and performance are critical.</p>
+              Our Metals Products are manufactured from high-quality ferrous and non-ferrous alloys using  advanced production techniques, ensuring strength, durability, and precision. These products are engineered for industrial, automotive, aerospace, and construction applications where reliability and performance are critical.</p>
 
               <ul className="list-disc pl-5 space-y-2 mt-3 text-gray-700">
                 <li>Manufactured from premium steel, aluminum, copper, and alloy materials</li>
@@ -136,75 +136,83 @@ Our Metals Products are manufactured from high-quality ferrous and non-ferrous a
           </div>
 
           {/* Text Content */}
-          <motion.div
-            className="flex flex-wrap lg:w-1/2 sm:w-2/3 content-start sm:pr-10 gap-6"
-            initial={{ y: 50, opacity: 0 }}
-            whileInView={{ y: 0, opacity: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
-          >
-            <div className="w-full">
-              <h2 className="title-font text-2xl sm:text-2xl mb-2 text-gray-900">
-                Key Features:
-              </h2>
-              <p className="leading-relaxed text-gray-700">
-              Manufactured from premium steel, aluminum, copper, and alloy materials
-                <br />
-                High tensile and yield strength for heavy-duty applications
-                <br />
-               Corrosion and wear-resistant surfaces
-                <br />
-              Precision machining and consistent dimensional accuracy
-                <br />
-                Supports small-batch and large-scale production
-                <br />
-              Customizable sizes and shapes to meet specific client requirements
-              </p>
+        <motion.div
+  className="flex flex-wrap lg:w-1/2 sm:w-2/3 content-start sm:pr-10 gap-6"
+  initial={{ y: 50, opacity: 0 }}
+  whileInView={{ y: 0, opacity: 1 }}
+  viewport={{ once: true }}
+  transition={{ duration: 0.8 }}
+>
+  <div className="w-full">
+    {/* Key Features */}
+    <h2 className="title-font text-2xl sm:text-2xl mb-2 text-gray-900">
+      Key Features of ITOP Precision Castings
+    </h2>
+    <p className="leading-relaxed text-gray-700">
+      • Manufactured from <strong>premium steel, aluminum, copper, and alloy materials</strong>
+      <br />
+      • High <strong>tensile and yield strength</strong>, suitable for heavy-duty applications
+      <br />
+      • <strong>Corrosion- and wear-resistant surfaces</strong> for long-lasting performance
+      <br />
+      • <strong>Precision machining</strong> ensures consistent dimensional accuracy
+      <br />
+      • Supports both <strong>small-batch and large-scale production</strong>
+      <br />
+      • <strong>Customizable sizes and shapes</strong> to meet specific client requirements
+    </p>
 
-              <h2 className="title-font text-2xl sm:text-3xl mt-6 mb-2 text-gray-900">
-                Applications:
-              </h2>
-              <p className="leading-relaxed text-gray-700">
-               Automotive: Engine components, gears, shafts, chassis parts
-                <br />
-               Aerospace: Structural components, landing gear parts, brackets
-                <br />
-                Industrial: Valves, hydraulic components, heavy machinery parts
-                <br />
-               Construction: Beams, metal frameworks, fasteners
-              </p>
+    {/* Applications */}
+    <h2 className="title-font text-2xl sm:text-2xl mt-6 mb-2 text-gray-900">
+      Applications of ITOP Precision Castings
+    </h2>
+    <p className="leading-relaxed text-gray-700">
+      <strong>Automotive:</strong> Engine components, gears, shafts, chassis parts
+      <br />
+      <strong>Aerospace:</strong> Structural components, landing gear parts, brackets
+      <br />
+      <strong>Industrial:</strong> Valves, hydraulic components, heavy machinery parts
+      <br />
+      <strong>Construction:</strong> Beams, metal frameworks, fasteners
+    </p>
 
-              <h2 className="title-font text-2xl sm:text-3xl mt-6 mb-2 text-gray-900">
-           Fittings, flanges, high-pressure components
-              </h2>
-              <p className="leading-relaxed text-gray-700">
-                Material Grades: Stainless steel, carbon steel, aluminum alloys, copper alloys
-                <br />
-                Production Volume: Customizable, from small orders to 50K+ units per year
-                <br />
-                Surface Finish: Polished, coated, or machined as per requirement
-                <br />
-                Strength: Designed to meet mechanical and fatigue requirements
-              </p>
-            </div>
-          </motion.div>
+    {/* Oil & Gas / High-Performance Components */}
+    <h2 className="title-font text-2xl sm:text-2xl mt-6 mb-2 text-gray-900">
+      Oil & Gas and High-Performance Components
+    </h2>
+    <p className="leading-relaxed text-gray-700">
+      • <strong>Products:</strong> Fittings, flanges, high-pressure components
+      <br />
+      • <strong>Material Grades:</strong> Stainless steel, carbon steel, aluminum alloys, copper alloys
+      <br />
+      • <strong>Production Volume:</strong> Flexible, from small orders up to 50,000+ units per year
+      <br />
+      • <strong>Surface Finish:</strong> Polished, coated, or machined as per client requirements
+      <br />
+      • <strong>Strength:</strong> Designed to meet rigorous mechanical and fatigue standards
+    </p>
+  </div>
+</motion.div>
+
 
           {/* Stats Image */}
-          <motion.div
-            className="lg:w-1/2 sm:w-1/3 w-full rounded-lg overflow-hidden mt-6 sm:mt-0 flex justify-center items-center"
-            initial={{ scale: 0.9, opacity: 0 }}
-            whileInView={{ scale: 1, opacity: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
-          >
-            <motion.img
-              className="object-cover object-center w-full h-full rounded-lg shadow-lg"
-              src={statsImg}
-              alt="Forged Products Stats"
-              whileHover={{ scale: 1.05 }}
-              transition={{ duration: 0.5 }}
-            />
-          </motion.div>
+     <motion.div
+  className="lg:w-1/2 sm:w-1/3 w-full rounded-lg overflow-hidden flex justify-center items-center 
+             h-64 sm:h-80 md:h-96 mt-10 sm:mt-12 md:mt-36"
+  initial={{ scale: 0.9, opacity: 0 }}
+  whileInView={{ scale: 1, opacity: 1 }}
+  viewport={{ once: true }}
+  transition={{ duration: 0.8 }}
+>
+  <motion.img
+    className="object-cover object-center w-full h-full rounded-lg shadow-lg"
+    src={statsImg}
+    alt="Forged Products Stats"
+    whileHover={{ scale: 1.05 }}
+    transition={{ duration: 0.5 }}
+  />
+</motion.div>
+
         </div>
       </section>
 

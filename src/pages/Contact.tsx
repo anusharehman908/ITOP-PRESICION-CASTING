@@ -6,31 +6,9 @@ import { Link } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
-import { useToast } from '@/hooks/use-toast';
 import bannerImage from '@/assets/Sustainability2.jpg'; // your banner image
 
-// Firebase imports
-import { initializeApp } from "firebase/app";
-import { getDatabase, ref, push } from "firebase/database";
-
-// Firebase config
-const firebaseConfig = {
-  apiKey: "AIzaSyA6kCNxD01TTHtsCFWEXZfGTeqcpWAAJfQ",
-  authDomain: "real-time-database-with-authen.firebaseapp.com",
-  databaseURL: "https://real-time-database-with-authen-default-rtdb.firebaseio.com",
-  projectId: "real-time-database-with-authen",
-  storageBucket: "real-time-database-with-authen.appspot.com",
-  messagingSenderId: "1009645705361",
-  appId: "1:1009645705361:web:b76ce7a57e8ce57d02c730",
-  measurementId: "G-5SDBNQCRJZ"
-};
-
-// Initialize Firebase
-const app = initializeApp(firebaseConfig);
-const database = getDatabase(app);
-
 const Contact = () => {
-  const { toast } = useToast();
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -38,31 +16,6 @@ const Contact = () => {
     subject: '',
     message: '',
   });
-
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-
-    try {
-      // Save data to Firebase Realtime Database
-      const formRef = ref(database, 'contacts');
-      await push(formRef, formData);
-
-      toast({
-        title: 'Message Sent',
-        description: 'Thank you for contacting us. We will respond shortly.',
-      });
-
-      // Reset form
-      setFormData({ name: '', email: '', company: '', subject: '', message: '' });
-    } catch (error) {
-      toast({
-        title: 'Error',
-        description: 'Failed to send message. Please try again.',
-        variant: 'destructive',
-      });
-      console.error("Firebase Error:", error);
-    }
-  };
 
   return (
     <div className="min-h-screen bg-background">
@@ -91,12 +44,11 @@ const Contact = () => {
               {/* Form */}
               <div>
                 <h2 className="text-2xl font-bold text-foreground mb-6">Send us a message</h2>
-                <form onSubmit={handleSubmit} className="space-y-6">
+                <form className="space-y-6">
                   <div className="grid sm:grid-cols-2 gap-4">
                     <div>
                       <label className="block text-sm font-medium text-foreground mb-2">Name *</label>
                       <Input
-                        required
                         value={formData.name}
                         onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                         placeholder="Your name"
@@ -106,7 +58,6 @@ const Contact = () => {
                       <label className="block text-sm font-medium text-foreground mb-2">Email *</label>
                       <Input
                         type="email"
-                        required
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                         placeholder="your@email.com"
@@ -125,7 +76,6 @@ const Contact = () => {
                     <div>
                       <label className="block text-sm font-medium text-foreground mb-2">Subject *</label>
                       <Input
-                        required
                         value={formData.subject}
                         onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
                         placeholder="Subject"
@@ -135,14 +85,13 @@ const Contact = () => {
                   <div>
                     <label className="block text-sm font-medium text-foreground mb-2">Message *</label>
                     <Textarea
-                      required
                       rows={5}
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                       placeholder="Your message..."
                     />
                   </div>
-                  <Button type="submit" size="lg">
+                  <Button type="button" size="lg">
                     Send Message
                     <Send className="ml-2 h-4 w-4" />
                   </Button>
@@ -159,8 +108,8 @@ const Contact = () => {
                       <div className="flex items-start gap-4">
                         <MapPin className="h-5 w-5 text-primary mt-1" />
                         <div>
-                          <p className="text-foreground">  Zouping City, Shandong Pro,</p>
-                          <p className="text-muted-foreground"> China.</p>
+                          <p className="text-foreground">Zouping City, Shandong Pro,</p>
+                          <p className="text-muted-foreground">China.</p>
                         </div>
                       </div>
                       <div className="flex items-center gap-4">
