@@ -2,7 +2,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { useNavigate } from "react-router-dom";
-import backgroundImg from "@/assets/susbg.png"; // <-- Import your background image
+import backgroundImg from "@/assets/invesmentbanner.jpg"; // <-- Import your background image
 
 /* ===== CARD DATA ===== */
 const cards = [
