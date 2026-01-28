@@ -242,27 +242,54 @@ const HeavyForging = () => {
           </Swiper>
         </div>
       </section>
+{/* 4. Forging Expertise (Technical Highlights) */}
+<section className="py-24 bg-white">
+  <div className="container px-5 mx-auto text-center mb-16">
+    <h1 className="text-3xl md:text-4xl font-black text-gray-900 uppercase tracking-tighter">
+      Technical Highlights
+    </h1>
+    <div className="w-24 h-1.5 bg-orange-500 mx-auto mt-4 rounded-full"></div>
+    <p className="text-gray-500 mt-4 font-medium">Click on any expertise to explore technical specifications</p>
+  </div>
+  
+  <div className="container px-5 mx-auto flex flex-wrap -m-4">
+    {teamMembers.map((member, index) => (
+      <div key={index} className="p-4 lg:w-1/2 w-full">
+        {/* Added onClick and styling for interactivity */}
+        <motion.div 
+          whileHover={{ y: -5, scale: 1.01 }}
+          whileTap={{ scale: 0.98 }}
+          onClick={() => navigate("/")} // Apna desired route yahan likhein
+          className="h-full flex sm:flex-row flex-col items-center bg-white p-8 rounded-[2rem] shadow-lg border border-gray-50 hover:border-orange-500 hover:shadow-orange-100 transition-all cursor-pointer group"
+        >
+          {/* Bigger Image in Highlight Cards */}
+          <div className="flex-shrink-0 overflow-hidden rounded-2xl w-48 h-48 shadow-xl">
+            <img 
+              className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500" 
+              src={member.img} 
+              alt={member.role} 
+            />
+          </div>
 
-      {/* 4. Forging Expertise (Team) */}
-      <section className="py-24">
-        <div className="container px-5 mx-auto text-center mb-16">
-          <h1 className="text-3xl font-black text-gray-900 uppercase">Technical Highlights</h1>
-          <div className="w-20 h-1 bg-orange-500 mx-auto mt-4 rounded"></div>
-        </div>
-        <div className="container px-5 mx-auto flex flex-wrap -m-4">
-          {teamMembers.map((member, index) => (
-            <div key={index} className="p-4 lg:w-1/2 w-full">
-              <div className="h-full flex sm:flex-row flex-col items-center bg-white p-8 rounded-3xl shadow-md border hover:border-orange-200 transition-all">
-                <img className="flex-shrink-0 rounded-2xl w-40 h-40 object-cover sm:mb-0 mb-6 shadow-lg" src={member.img} alt={member.role} />
-                <div className="flex-grow sm:pl-8 text-center sm:text-left">
-                  <h2 className="text-orange-500 font-black uppercase text-sm mb-2">{member.role}</h2>
-                  <p className="text-gray-600 font-medium leading-relaxed">{member.desc}</p>
-                </div>
-              </div>
-            </div>
-          ))}
-        </div>
-      </section>
+          <div className="flex-grow sm:pl-10 text-center sm:text-left mt-6 sm:mt-0">
+            <h2 className="text-orange-500 font-black uppercase text-sm tracking-[0.15em] mb-3">
+              {member.role}
+            </h2>
+            <p className="text-gray-700 font-semibold leading-relaxed text-lg mb-4">
+              {member.desc}
+            </p>
+            <span className="text-orange-600 font-bold text-sm inline-flex items-center group-hover:translate-x-2 transition-transform">
+              LEARN MORE 
+              <svg className="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </span>
+          </div>
+        </motion.div>
+      </div>
+    ))}
+  </div>
+</section>
 
       <Footer />
     </div>
