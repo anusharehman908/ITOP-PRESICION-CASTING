@@ -7,213 +7,176 @@ import { motion } from "framer-motion";
 // Image imports
 import bannerImg from "@/assets/forgedbg.png";
 import forgedProductImg from "@/assets/pro2.png";
-import statsImg from "@/assets/forgedimg.png";
+import statsImg from "@/assets/forging9.jpeg";
 
 const ForgedProducts = () => {
   const navigate = useNavigate();
 
+  const fadeInUp = {
+    initial: { y: 30, opacity: 0 },
+    whileInView: { y: 0, opacity: 1 },
+    viewport: { once: true },
+    transition: { duration: 0.5 }
+  };
+
+  // Detailed Product Categories
+  const productCategories = [
+    { title: "Drivetrain Components", items: ["Crankshafts", "Connecting Rods", "Camshafts", "Transmission Gears"] },
+    { title: "Infrastructure & Energy", items: ["Heavy Duty Flanges", "Wind Turbine Hubs", "Pipeline Valves", "Drilling Bits"] },
+    { title: "Aerospace Solutions", items: ["Engine Mounts", "Landing Gear Parts", "Turbine Discs", "Structural Brackets"] },
+    { title: "Custom Forging", items: ["Open Die Forging", "Closed Die Forging", "Rolled Rings", "Hammer Forging"] }
+  ];
+
+  const forgingSteps = [
+    { step: "01", title: "Heating", desc: "Billets are heated to precise temperatures to ensure optimal plasticity." },
+    { step: "02", title: "Forging", desc: "Applying massive pressure to align the metal's grain flow for strength." },
+    { step: "03", title: "Cooling", desc: "Controlled cooling to prevent internal stresses and micro-cracks." },
+    { step: "04", title: "Testing", desc: "Rigorous NDT testing (Ultrasonic, Magnetic) for 100% perfection." }
+  ];
+
   return (
-    <>
+    <div className="bg-white min-h-screen font-sans selection:bg-orange-100 overflow-x-hidden">
       <Header />
 
-      {/* Banner Image with Heading */}
-      <motion.div
-        className="relative w-full h-64 sm:h-80 md:h-96"
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ duration: 1 }}
-      >
-        <img
-          src={bannerImg}
-          alt="Forged Products Banner"
-          className="w-full h-full object-cover rounded-b-lg"
-        />
-        <div className="absolute inset-0 bg-orange-400 bg-opacity-40 flex items-center justify-center">
-          <motion.h1
-            className="text-black text-3xl sm:text-4xl md:text-5xl font-bold tracking-wide text-center px-4"
-            initial={{ y: -20, opacity: 0 }}
-            animate={{ y: 0, opacity: 1 }}
-            transition={{ duration: 1 }}
+      {/* 1. HERO SECTION - Mobile Responsive */}
+      <section className="relative w-full h-[60vh] md:h-[500px] flex items-center justify-center">
+        <img src={bannerImg} className="absolute inset-0 w-full h-full object-cover" alt="Banner" />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/70 to-black/40"></div>
+        <div className="relative z-10 text-center px-4">
+          <motion.h1 
+            initial={{ opacity: 0, scale: 0.9 }} animate={{ opacity: 1, scale: 1 }}
+            className="text-white text-4xl md:text-7xl font-black uppercase tracking-tighter"
           >
-            Forged  Products
+            Industrial <span className="text-orange-500">Forging</span>
           </motion.h1>
+          <p className="text-gray-300 mt-4 text-sm md:text-xl max-w-2xl mx-auto font-medium">
+            Engineering excellence through high-pressure metal transformation. Delivering components that define durability.
+          </p>
         </div>
-      </motion.div>
+      </section>
 
-      {/* Product Section */}
-      <section className="text-gray-800 body-font overflow-hidden">
-        <div className="container px-4 sm:px-5 py-12 mx-auto">
-          <div className="flex flex-wrap lg:flex-nowrap lg:gap-10 gap-6 items-center">
-            {/* Main Product Image */}
-            <motion.div
-              className="lg:w-1/2 w-full flex justify-center items-center"
-              initial={{ y: 50, opacity: 0 }}
-              whileInView={{ y: 0, opacity: 1 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.8 }}
-            >
-              <motion.img
-                alt="Forged Product"
-                className="lg:w-4/5 w-full h-64 sm:h-80 md:h-96 object-cover object-center rounded shadow-lg"
-                src={forgedProductImg}
-                whileHover={{ scale: 1.05, rotate: 1 }}
-                transition={{ duration: 0.5 }}
-              />
-            </motion.div>
+      {/* 2. CORE PRODUCT RANGE GRID */}
+      <section className="py-16 md:py-24 px-4 md:px-0">
+        <div className="container mx-auto">
+          <div className="flex flex-col lg:flex-row items-center gap-12">
+            {/* Image Box */}
+            <div className="w-full lg:w-1/2">
+              <motion.div {...fadeInUp} className="bg-gray-50 rounded-[2rem] p-4 md:p-12 border border-gray-100 shadow-inner">
+                <img src={forgedProductImg} className="w-full h-auto object-contain drop-shadow-2xl" alt="Product" />
+              </motion.div>
+            </div>
 
-            {/* Product Content */}
-            <motion.div
-              className="lg:w-1/2 w-full lg:pl-10 lg:py-6 mt-6 lg:mt-0"
-              initial={{ y: 50, opacity: 0 }}
-              whileInView={{ y: 0, opacity: 1 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.8 }}
-            >
-              <h2 className="text-sm title-font text-gray-500 tracking-widest">
-                FORGED PRODUCTS
-              </h2>
-              <h1 className="text-gray-900 text-2xl sm:text-3xl md:text-4xl title-font font-bold mb-3">
-                Precision Forged Components
-              </h1>
-
-              <div className="flex mb-4">
-                <span className="flex items-center">
-                  {[1, 2, 3, 4].map((star) => (
-                    <svg
-                      key={star}
-                      fill="currentColor"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                      className="w-4 h-4 text-gray-600"
-                      viewBox="0 0 24 24"
-                    >
-                      <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
-                    </svg>
-                  ))}
-                  <span className="text-gray-600 ml-3">4 Reviews</span>
-                </span>
+            {/* Content Box */}
+            <div className="w-full lg:w-1/2">
+              <span className="text-orange-600 font-black tracking-widest text-xs uppercase bg-orange-50 px-3 py-1 rounded-md">Precision Catalogue</span>
+              <h2 className="text-3xl md:text-5xl font-black text-gray-900 mt-4 mb-8 uppercase leading-tight">Elite Forged <br/>Components</h2>
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                {productCategories.map((cat, idx) => (
+                  <div key={idx} className="p-6 border border-gray-100 rounded-2xl hover:shadow-lg transition-shadow bg-white">
+                    <h4 className="text-orange-500 font-bold mb-3 uppercase text-sm tracking-wider">{cat.title}</h4>
+                    <ul className="space-y-2">
+                      {cat.items.map((item, i) => (
+                        <li key={i} className="text-gray-600 text-sm flex items-center gap-2">
+                          <span className="w-1.5 h-1.5 bg-gray-300 rounded-full"></span> {item}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
               </div>
-
-              <p className="leading-relaxed text-gray-700">
-                Our forged products are manufactured using high-pressure forging techniques to ensure maximum strength, durability, and consistency. Suitable for automotive, aerospace, industrial, and oil & gas applications, these products provide superior mechanical properties and excellent fatigue resistance.
-              </p>
-
-              <ul className="list-disc pl-5 space-y-2 mt-3 text-gray-700">
-                <li>High tensile strength and toughness</li>
-                <li>Superior surface finish with minimal machining</li>
-                <li>Wide range of sizes and shapes</li>
-                <li>Supports small and large batch production</li>
-                <li>Cost-effective for medium to high volume runs</li>
-                <li>Enhanced safety and reliability for critical applications</li>
-              </ul>
-
-              <motion.button
-                onClick={() => navigate("/")}
-                className="mt-6 bg-orange-400 hover:bg-orange-500 text-white font-medium px-6 py-3 rounded shadow-lg transition-all duration-300"
-                whileHover={{ scale: 1.05, rotate: 1 }}
-                whileTap={{ scale: 0.95 }}
-              >
-                Back to Home
-              </motion.button>
-            </motion.div>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* Applications & Stats */}
-      <section className="text-gray-600 body-font">
-        <div className="container px-4 sm:px-5 py-12 mx-auto flex flex-wrap">
-          <div className="w-full mb-8">
-            <motion.h1
-              className="text-3xl sm:text-4xl md:text-5xl font-bold mb-10 text-center"
-              initial={{ y: 20, opacity: 0 }}
-              whileInView={{ y: 0, opacity: 1 }}
-              viewport={{ once: true }}
-              transition={{ duration: 1 }}
-            >
-              <span className="text-orange-400">Forged </span>{" "}
-              <span className="text-gray-900">Overview</span>
-            </motion.h1>
+      {/* 3. TECHNICAL MANUFACTURING STEPS */}
+      <section className="py-20 bg-gray-900 text-white">
+        <div className="container mx-auto px-4 md:px-0 text-center">
+          <h3 className="text-orange-500 font-bold uppercase tracking-[0.3em] text-xs mb-4">The Forging Process</h3>
+          <h2 className="text-3xl md:text-5xl font-black mb-16 uppercase italic">Built for the <span className="text-orange-500">Toughest</span> Tasks</h2>
+          
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            {forgingSteps.map((step, idx) => (
+              <motion.div key={idx} {...fadeInUp} transition={{ delay: idx * 0.1 }} className="relative p-8 bg-white/5 rounded-3xl border border-white/10 text-left group hover:bg-white/10 transition-all">
+                <span className="text-6xl font-black text-white/10 absolute top-4 right-4 group-hover:text-orange-500/20">{step.step}</span>
+                <h4 className="text-xl font-bold mb-4 text-orange-500">{step.title}</h4>
+                <p className="text-gray-400 text-sm leading-relaxed">{step.desc}</p>
+              </motion.div>
+            ))}
           </div>
+        </div>
+      </section>
 
-          {/* Text Content */}
-        <motion.div
-  className="flex flex-wrap lg:w-1/2 sm:w-2/3 content-start sm:pr-10 gap-6"
-  initial={{ y: 50, opacity: 0 }}
-  whileInView={{ y: 0, opacity: 1 }}
-  viewport={{ once: true }}
-  transition={{ duration: 0.8 }}
->
-  <div className="w-full">
-    <h2 className="title-font text-2xl sm:text-2xl mb-2 text-gray-900">
-      Key Features of ITOP Precision Castings
-    </h2>
-    <p className="leading-relaxed text-gray-700">
-      • Exceptional strength and durability, performing reliably under extreme conditions
-      <br />
-      • Superior surface finish, minimizing the need for additional machining
-      <br />
-      • Wide variety of sizes, shapes, and custom configurations available
-      <br />
-      • Flexible production capabilities, supporting both small-batch and large-scale orders
-      <br />
-      • Cost-efficient solutions for medium to high-volume production
-      <br />
-      • Enhanced safety and reliability, ideal for critical and high-performance applications
-    </p>
+      {/* 4. DETAILED SPECS TABLE & GLOBAL DATA */}
+      <section className="py-24">
+        <div className="container mx-auto px-4">
+          <div className="flex flex-col lg:flex-row gap-16">
+            
+            {/* Left Column: Extensive Info */}
+            <div className="w-full lg:w-3/5 space-y-12">
+              <div>
+                <h2 className="text-4xl font-black text-gray-900 uppercase mb-6 leading-none">Material & Technical <br/> <span className="text-orange-500">Standards</span></h2>
+                <p className="text-gray-600 text-lg">We maintain a rigorous quality ecosystem where every component is tracked through its heat-code. Our forging ensures zero porosity and exceptional fatigue resistance.</p>
+              </div>
 
-    <h2 className="title-font text-2xl sm:text-2xl mt-6 mb-2 text-gray-900">
-      Applications of ITOP Precision Castings
-    </h2>
-    <p className="leading-relaxed text-gray-700">
-      <strong>Automotive Applications:</strong> Gears, crankshafts, connecting rods, axle shafts, wheel hubs
-      <br />
-      <strong>Aerospace Applications:</strong> Landing gear components, turbine shafts, structural brackets
-      <br />
-      <strong>Industrial Applications:</strong> Valve bodies, press parts, hydraulic components, heavy-duty machinery components
-      <br />
-      <strong>Oil & Gas Applications:</strong> High-pressure fittings, flanges, couplings, and critical pipeline components
-    </p>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div className="space-y-4">
+                  <h5 className="font-black text-gray-900 uppercase text-sm border-b-2 border-orange-500 pb-2 inline-block">Material Capabilities</h5>
+                  <p className="text-gray-500 text-sm">Carbon Steel (A105), Alloy Steel (4140, 4340), Stainless (304, 316L, Duplex), and Non-Ferrous alloys.</p>
+                </div>
+                <div className="space-y-4">
+                  <h5 className="font-black text-gray-900 uppercase text-sm border-b-2 border-orange-500 pb-2 inline-block">Quality Assurance</h5>
+                  <p className="text-gray-500 text-sm">Destructive and Non-Destructive Testing (NDT), Spectrometer Analysis, and Hardness Mapping.</p>
+                </div>
+              </div>
 
-    <h2 className="title-font text-2xl sm:text-2xl mt-6 mb-2 text-gray-900">
-      Oil & Gas Solutions by ITOP Precision Casting
-    </h2>
-    <p className="leading-relaxed text-gray-700">
-      • <strong>Products Manufactured:</strong> Over 150 specialized casting types
-      <br />
-      • <strong>Clients Served:</strong> Trusted by 120+ global clients
-      <br />
-      • <strong>Material Grades Supported:</strong> 20+ high-performance alloys
-      <br />
-      • <strong>Annual Production Volume:</strong> 50,000+ units, ensuring timely and reliable delivery
-    </p>
-  </div>
-</motion.div>
+              {/* Application List */}
+              <div className="bg-orange-50 p-8 rounded-3xl border border-orange-100">
+                <h4 className="font-black text-gray-900 mb-4 uppercase italic">Global Application Verticals:</h4>
+                <div className="grid grid-cols-2 gap-4">
+                  {["Marine Engineering", "Heavy Mining", "Defense & Armory", "Nuclear Power", "Space Exploration", "Automotive Racing"].map((item, i) => (
+                    <div key={i} className="text-gray-700 text-sm font-bold flex items-center gap-2 italic">
+                      ✓ {item}
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
 
+            {/* Right Column: Global Stats Image */}
+            <div className="w-full lg:w-2/5">
+              <motion.div 
+                whileInView={{ opacity: 1, x: 0 }} initial={{ opacity: 0, x: 30 }}
+                className="relative h-full rounded-[3rem] overflow-hidden shadow-2xl border-[8px] border-white"
+              >
+                <img src={statsImg} className="w-full h-full object-cover min-h-[400px]" alt="Factory" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+                <div className="absolute bottom-10 left-10 text-white">
+               
+                </div>
+              </motion.div>
+            </div>
 
-          {/* Stats Image */}
-        <motion.div
-  className="lg:w-1/2 sm:w-1/3 w-full rounded-lg overflow-hidden flex justify-center items-center 
-             h-64 sm:h-80 md:h-96 mt-10 sm:mt-12 md:mt-36"
-  initial={{ scale: 0.9, opacity: 0 }}
-  whileInView={{ scale: 1, opacity: 1 }}
-  viewport={{ once: true }}
-  transition={{ duration: 0.8 }}
->
-  <motion.img
-    className="object-cover object-center w-full h-full rounded-lg shadow-lg"
-    src={statsImg}
-    alt="Forged Products Stats"
-    whileHover={{ scale: 1.05 }}
-    transition={{ duration: 0.5 }}
-  />
-</motion.div>
+          </div>
+        </div>
+      </section>
 
+      {/* 5. CALL TO ACTION */}
+      <section className="pb-24 px-4">
+        <div className="container mx-auto bg-gray-900 rounded-[3rem] p-12 text-center relative overflow-hidden">
+          <div className="absolute top-0 left-0 w-full h-full bg-orange-500/5 pointer-events-none"></div>
+          <h2 className="text-white text-3xl md:text-5xl font-black mb-6 uppercase">Ready to Strengthen Your Supply Chain?</h2>
+          <p className="text-gray-400 mb-10 max-w-xl mx-auto">Contact our engineering team for custom drawings, material consultation, and bulk pricing.</p>
+          <div className="flex flex-col md:flex-row gap-4 justify-center">
+             <button onClick={() => navigate("/")} className="bg-orange-500 hover:bg-orange-600 text-white px-10 py-5 rounded-2xl font-black transition-all uppercase text-sm tracking-widest shadow-xl">Download Technical PDF</button>
+             <button onClick={() => navigate("/contact")} className="bg-white hover:bg-gray-200 text-gray-900 px-10 py-5 rounded-2xl font-black transition-all uppercase text-sm tracking-widest shadow-xl">Contact Sales Team</button>
+          </div>
         </div>
       </section>
 
       <Footer />
-    </>
+    </div>
   );
 };
 

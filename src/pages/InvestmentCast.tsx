@@ -5,14 +5,13 @@ import { useNavigate } from "react-router-dom";
 import { motion } from "framer-motion";
 
 // Image imports
-import bannerImg from "@/assets/invesmentimg.png"; // banner top
-import investmentCastImg from "@/assets/prodetails1.png"; // product image
-import statsImg from "@/assets/investimg.png"; // stats image
+import bannerImg from "@/assets/invesmentimg.png"; 
+import investmentCastImg from "@/assets/prodetails1.png"; 
+import statsImg from "@/assets/investimg.png"; 
 
 const InvestmentCast = () => {
   const navigate = useNavigate();
 
-  // Framer Motion variants
   const fadeInUp = {
     hidden: { opacity: 0, y: 50 },
     visible: { opacity: 1, y: 0, transition: { duration: 0.8 } },
@@ -24,86 +23,96 @@ const InvestmentCast = () => {
   };
 
   return (
-    <>
+    <div className="bg-white min-h-screen">
       <Header />
 
-      {/* Banner Image with Overlay Text */}
+      {/* 1. LARGE PREMIUM BANNER (No Solid Color Overlay) */}
       <motion.div
-        className="relative w-full h-64 sm:h-80 md:h-96"
+        className="relative w-full h-[60vh] md:h-[75vh] overflow-hidden"
         initial="hidden"
         animate="visible"
         variants={fadeIn}
       >
         <img
           src={bannerImg}
-          alt="Banner"
-          className="w-full h-full object-cover rounded-b-lg"
+          alt="Investment Casting Banner"
+          className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-orange-400 bg-opacity-40 flex items-center justify-center">
-          <h1 className="text-black text-3xl sm:text-4xl md:text-5xl font-bold tracking-wide text-center px-4 border-b-4 border-orange-500 inline-block pb-2">
-            Investment Casting
-          </h1>
+        {/* Subtle Dark Gradient for text readability instead of solid orange */}
+        <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-transparent to-black/60 flex flex-col items-center justify-center">
+          <motion.div 
+            initial={{ scale: 0.9, opacity: 0 }}
+            animate={{ scale: 1, opacity: 1 }}
+            transition={{ delay: 0.5 }}
+            className="text-center"
+          >
+            <h1 className="text-white text-4xl sm:text-6xl md:text-6xl font-black uppercase tracking-tighter">
+              Investment <span className="text-orange-500">Casting</span>
+            </h1>
+            <div className="h-1.5 w-32 bg-orange-500 mx-auto mt-4"></div>
+          </motion.div>
         </div>
       </motion.div>
 
-      {/* Product Section */}
-      <section className="text-gray-800 body-font overflow-hidden">
-        <div className="container px-4 sm:px-5 py-12 mx-auto">
+      {/* 2. PRODUCT DETAIL SECTION */}
+      <section className="py-20 overflow-hidden">
+        <div className="container px-4 md:px-6 mx-auto">
           <motion.div
-            className="flex flex-wrap lg:flex-nowrap lg:gap-10 gap-6"
+            className="flex flex-wrap lg:flex-nowrap items-center gap-12"
             variants={fadeInUp}
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
           >
-            <img
-              alt="Investment Cast Product"
-              className="lg:w-1/2 w-full h-64 sm:h-80 md:h-96 object-cover object-center rounded"
-              src={investmentCastImg}
-            />
+            <div className="w-full lg:w-1/2">
+               <div className="relative p-2 bg-gray-100 rounded-3xl shadow-inner">
+                  <img
+                    alt="Investment Cast Product"
+                    className="w-full h-[400px] md:h-[550px] object-contain rounded-2xl bg-white"
+                    src={investmentCastImg}
+                  />
+               </div>
+            </div>
 
-            <div className="lg:w-1/2 w-full lg:pl-10 lg:py-6 mt-4 lg:mt-0">
-              <h2 className="text-sm title-font text-gray-500 tracking-widest">
-                INVESTMENT CAST
+            <div className="w-full lg:w-1/2">
+              <span className="text-orange-600 font-black tracking-widest text-xs uppercase">Precision Engineering</span>
+              <h2 className="text-gray-900 text-3xl md:text-5xl font-black mt-2 mb-6 uppercase leading-tight">
+                Precision Investment <br/> Cast Product
               </h2>
-              <h1 className="text-gray-900 text-2xl sm:text-3xl md:text-4xl title-font font-bold mb-3 border-b-2 border-orange-400 inline-block pb-2">
-                Precision Investment Cast Product
-              </h1>
 
-              <div className="flex mb-4">
-                <span className="flex items-center">
-                  {[1, 2, 3, 4].map((star) => (
-                    <svg
-                      key={star}
-                      fill="currentColor"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                      className="w-4 h-4 text-gray-600"
-                      viewBox="0 0 24 24"
-                    >
+              <div className="flex items-center mb-6">
+                <div className="flex text-orange-500 mr-3">
+                  {[1, 2, 3, 4, 5].map((star) => (
+                    <svg key={star} fill="currentColor" className="w-5 h-5" viewBox="0 0 24 24">
                       <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
                     </svg>
                   ))}
-                  <span className="text-gray-600 ml-3">4 Reviews</span>
-                </span>
+                </div>
+                <span className="text-gray-500 font-bold text-sm uppercase tracking-widest border-l-2 border-gray-300 pl-3">Expert Verified Quality</span>
               </div>
 
-              <p className="leading-relaxed text-gray-700">
-                Investment Cast Products are manufactured using advanced precision casting techniques to deliver complex shapes, superior surface finish, and high dimensional accuracy. These products are ideal for industries that demand strength, reliability, and tight tolerances. Our investment casting process ensures minimal machining, excellent material utilization, and consistent quality across high-volume production.
+              <p className="leading-relaxed text-gray-700 text-lg mb-8">
+                Investment Cast Products are manufactured using advanced precision casting techniques to deliver complex shapes, superior surface finish, and high dimensional accuracy. These products are ideal for industries that demand strength, reliability, and tight tolerances.
               </p>
 
-              <ul className="list-disc pl-5 space-y-2 mt-3 text-gray-700">
-                <li>High dimensional accuracy & smooth surface finish</li>
-                <li>Suitable for complex and intricate designs</li>
-                <li>Wide range of metal alloys supported</li>
-                <li>Excellent strength and durability</li>
-                <li>Cost-effective for medium to large production runs</li>
-                <li>Minimal material wastage</li>
-              </ul>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-10">
+                {[
+                  "High dimensional accuracy",
+                  "Intricate & complex designs",
+                  "Wide range of metal alloys",
+                  "Superior surface finish",
+                  "Excellent durability",
+                  "Minimal material wastage"
+                ].map((item, i) => (
+                  <div key={i} className="flex items-center gap-2 text-gray-800 font-semibold italic">
+                    <span className="text-orange-500 text-xl font-bold">✓</span> {item}
+                  </div>
+                ))}
+              </div>
 
               <motion.button
                 onClick={() => navigate("/")}
-                className="mt-6 bg-orange-400 hover:bg-orange-500 text-white font-medium px-6 py-3 rounded transition-all duration-300"
+                className="bg-gray-900 hover:bg-orange-600 text-white font-black uppercase tracking-widest px-10 py-5 rounded-2xl transition-all shadow-xl"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
               >
@@ -114,86 +123,91 @@ const InvestmentCast = () => {
         </div>
       </section>
 
-      {/* Stats & Applications Section */}
-      <section className="text-gray-600 body-font">
-        <div className="container px-4 sm:px-5 py-12 mx-auto flex flex-wrap">
-          <div className="w-full mb-8">
-            <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-10 text-center border-b-4 border-orange-400 inline-block pb-3">
-              <span className="text-orange-400">Applications</span>{" "}
-              <span className="text-gray-900">Overview</span>
-            </h1>
+      {/* 3. APPLICATIONS OVERVIEW SECTION */}
+      <section className="py-24 bg-gray-50">
+        <div className="container px-4 md:px-6 mx-auto">
+          <div className="text-center mb-20">
+             <h2 className="text-orange-500 font-black tracking-[0.3em] text-xs uppercase mb-4">Market Verticals</h2>
+             <h1 className="text-4xl md:text-6xl font-black text-gray-900 uppercase tracking-tighter">
+                Applications <span className="text-orange-500 italic font-light">Overview</span>
+             </h1>
           </div>
 
-          {/* Applications Text */}
-          <motion.div
-            className="flex flex-wrap lg:w-1/2 sm:w-2/3 content-start sm:pr-10 gap-6"
-            variants={fadeInUp}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true }}
-          >
-            <div className="w-full">
-              <h2 className="title-font text-2xl sm:text-2xl mb-2 text-gray-900 border-b-2 border-orange-300 inline-block pb-1">
-                Aerospace Components by ITOP Precision Casting
-              </h2>
-              <p className="leading-relaxed text-gray-700">
-                ITOP Precision Casting manufactures high-precision components for aerospace applications, including compressor frames, turbine shrouds, airfoils, housings, valves, exhaust cases, aircraft structural parts, and high-temperature engine components.
-              </p>
-
-              <h2 className="title-font text-2xl sm:text-2xl mt-6 mb-2 text-gray-900 border-b-2 border-orange-300 inline-block pb-1">
-                Power & Energy Solutions by ITOP Precision Casting
-              </h2>
-              <p className="leading-relaxed text-gray-700">
-                ITOP supplies precision-engineered castings, seamless pipes, fittings, forgings, and high-pressure blades and vanes for power generation and oil & gas applications, ensuring strength, reliability, and performance under extreme conditions.
-              </p>
-
-              <h2 className="title-font text-2xl sm:text-2xl mt-6 mb-2 text-gray-900 border-b-2 border-orange-300 inline-block pb-1">
-                Industrial & Advanced Technology Castings by ITOP
-              </h2>
-              <p className="leading-relaxed text-gray-700">
-                ITOP is a trusted manufacturer of precision castings for industrial and advanced technology sectors, including medical components, motorsport parts, aerospace support systems, impellers, prosthetics, and high-performance rotating components.
-              </p>
-
-              {/* Stats */}
-              <div className="flex flex-wrap gap-4 mt-6">
-                <div className="p-4 sm:w-1/2 lg:w-1/4 w-1/2 bg-white shadow rounded-lg text-center">
-                  <h2 className="title-font font-medium text-2xl sm:text-3xl text-gray-900">2.7K</h2>
-                  <p className="leading-relaxed text-gray-600">Users</p>
-                </div>
-                <div className="p-4 sm:w-1/2 lg:w-1/4 w-1/2 bg-white shadow rounded-lg text-center">
-                  <h2 className="title-font font-medium text-2xl sm:text-3xl text-gray-900">1.8K</h2>
-                  <p className="leading-relaxed text-gray-600">Subscribers</p>
-                </div>
-                <div className="p-4 sm:w-1/2 lg:w-1/4 w-1/2 bg-white shadow rounded-lg text-center">
-                  <h2 className="title-font font-medium text-2xl sm:text-3xl text-gray-900">4</h2>
-                  <p className="leading-relaxed text-gray-600">Products</p>
-                </div>
+          <div className="flex flex-wrap lg:flex-nowrap gap-16 items-start">
+            {/* Applications Text Column */}
+            <motion.div
+              className="w-full lg:w-1/2 space-y-10"
+              variants={fadeInUp}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true }}
+            >
+              <div className="group">
+                <h3 className="text-2xl font-black text-gray-900 uppercase mb-3 group-hover:text-orange-600 transition-colors">
+                  Aerospace Components
+                </h3>
+                <p className="text-gray-600 leading-relaxed border-l-4 border-orange-500 pl-4 italic">
+                  ITOP Precision Casting manufactures high-precision components for aerospace applications, including compressor frames, turbine shrouds, airfoils, housings, and exhaust cases.
+                </p>
               </div>
-            </div>
-          </motion.div>
 
-          {/* Stats Image (Height Short) */}
-         <motion.div
-  className="lg:w-1/2 sm:w-1/3 w-full rounded-lg overflow-hidden mt-6 sm:mt-0 h-64 sm:h-80 md:h-96"
-  variants={fadeInUp}
-  initial="hidden"
-  whileInView="visible"
-  viewport={{ once: true }}
->
-  <img
-    className="object-cover object-center w-full h-full rounded-lg"
-    src={statsImg}
-    alt="stats"
-  />
-</motion.div>
+              <div className="group">
+                <h3 className="text-2xl font-black text-gray-900 uppercase mb-3 group-hover:text-orange-600 transition-colors">
+                  Power & Energy Solutions
+                </h3>
+                <p className="text-gray-600 leading-relaxed border-l-4 border-orange-500 pl-4 italic">
+                  ITOP supplies precision-engineered castings, seamless pipes, fittings, and high-pressure blades for power generation and oil & gas applications.
+                </p>
+              </div>
 
-          
+              <div className="group">
+                <h3 className="text-2xl font-black text-gray-900 uppercase mb-3 group-hover:text-orange-600 transition-colors">
+                  Industrial & Advanced Tech
+                </h3>
+                <p className="text-gray-600 leading-relaxed border-l-4 border-orange-500 pl-4 italic">
+                  ITOP is a trusted manufacturer for industrial sectors including medical components, motorsport parts, and high-performance rotating components.
+                </p>
+              </div>
+
+              {/* Stats Grid */}
+              <div className="grid grid-cols-3 gap-6 pt-6">
+                {[
+                  { val: "2.7K", lab: "Global Users" },
+                  { val: "1.8K", lab: "Deliveries" },
+                  { val: "40+", lab: "Alloys" }
+                ].map((stat, i) => (
+                  <div key={i} className="text-center bg-white p-6 rounded-3xl shadow-sm border border-gray-100">
+                    <p className="text-3xl font-black text-orange-500">{stat.val}</p>
+                    <p className="text-[10px] uppercase font-bold text-gray-400">{stat.lab}</p>
                   </div>
-                </section>
-          <Footer />
-              
-              </>
-            );
-          };
+                ))}
+              </div>
+            </motion.div>
+
+            {/* Application Image Column */}
+            <motion.div
+              className="w-full lg:w-1/2"
+              variants={fadeInUp}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true }}
+            >
+              <div className="relative h-[500px] rounded-[3rem] overflow-hidden shadow-2xl border-[12px] border-white">
+                <img
+                  className="object-cover w-full h-full"
+                  src={statsImg}
+                  alt="Manufacturing Stats"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-orange-500/20 to-transparent"></div>
+              </div>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+    </div>
+  );
+};
 
 export default InvestmentCast;
